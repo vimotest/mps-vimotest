@@ -22,7 +22,7 @@ See wiki: https://github.com/vimotest/mps-vimotest/wiki
 
 ## Getting Started
 
-* ensure you use Java 20 (required by Gradle 8.2)
+* ensure you use JDK 17 or newer to run Gradle (the wrapper uses Gradle 8.10.2; CI builds with JDK 21)
   * in the following, use `gradlew` for Windows, `./gradlew` for MacOS/Linux
 * execute `gradlew buildAndOpenProjectInMps`
     * this downloads MPS for your current OS and creates an executable installation in `build/mps-bundle`

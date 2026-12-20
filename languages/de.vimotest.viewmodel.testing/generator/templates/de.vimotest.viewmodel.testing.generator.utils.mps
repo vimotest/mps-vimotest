@@ -3200,6 +3200,43 @@
       <node concept="3Tm6S6" id="7NXUkdT9n65" role="1B3o_S" />
       <node concept="17QB3L" id="7NXUkdT9n6E" role="3clF45" />
     </node>
+    <node concept="2YIFZL" id="7NXUkdT9Z01" role="jymVt">
+      <property role="TrG5h" value="getStepObjectKeyForTestEnvironment" />
+      <node concept="37vLTG" id="7NXUkdT9Z02" role="3clF46">
+        <property role="TrG5h" value="testSuite" />
+        <node concept="3Tqbb2" id="7NXUkdT9Z03" role="1tU5fm">
+          <ref role="ehGHo" to="53m0:2Yd1qrJOhwF" resolve="ViewModelFeatureTestSuite" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="7NXUkdT9Z04" role="3clF46">
+        <property role="TrG5h" value="subKey" />
+        <node concept="17QB3L" id="7NXUkdT9Z05" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="7NXUkdT9Z06" role="3clF47">
+        <node concept="3clFbF" id="7NXUkdT9Z07" role="3cqZAp">
+          <node concept="3cpWs3" id="7NXUkdT9Z08" role="3clFbG">
+            <node concept="37vLTw" id="7NXUkdT9Z09" role="3uHU7w">
+              <ref role="3cqZAo" node="7NXUkdT9Z04" resolve="subKey" />
+            </node>
+            <node concept="3cpWs3" id="7NXUkdT9Z0a" role="3uHU7B">
+              <node concept="Xl_RD" id="7NXUkdT9Z0b" role="3uHU7w">
+                <property role="Xl_RC" value="#" />
+              </node>
+              <node concept="2OqwBi" id="7NXUkdT9Z0c" role="3uHU7B">
+                <node concept="37vLTw" id="7NXUkdT9Z0d" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7NXUkdT9Z02" resolve="testSuite" />
+                </node>
+                <node concept="3zqWPK" id="7NXUkdT9Z0e" role="2OqNvi">
+                  <ref role="37wK5l" to="fwln:4Pj3bOmvh0Z" resolve="getEffectiveTestEnvironmentName" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="7NXUkdT9Z0f" role="1B3o_S" />
+      <node concept="17QB3L" id="7NXUkdT9Z0g" role="3clF45" />
+    </node>
     <node concept="3Tm1VV" id="7NXUkdT9lK1" role="1B3o_S" />
     <node concept="2YIFZL" id="1XMXj$oM8Em" role="jymVt">
       <property role="TrG5h" value="getVirtualPackageForTestEnvironment" />

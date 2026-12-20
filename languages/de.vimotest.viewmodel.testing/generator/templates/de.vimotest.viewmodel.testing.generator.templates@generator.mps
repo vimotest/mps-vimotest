@@ -2675,15 +2675,29 @@
                             <node concept="2OqwBi" id="5ZcB1GgsUy1" role="33vP2m">
                               <node concept="1iwH7S" id="5ZcB1GgsUy2" role="2Oq$k0" />
                               <node concept="2g8Xeb" id="5ZcB1GgsUy3" role="2OqNvi">
-                                <node concept="2OqwBi" id="5ZcB1GgsUy4" role="2fWi3N">
-                                  <node concept="2OqwBi" id="5ZcB1GgsUy5" role="2Oq$k0">
-                                    <node concept="30H73N" id="5ZcB1GgsUy6" role="2Oq$k0" />
-                                    <node concept="3TrEf2" id="5ZcB1GgsUy7" role="2OqNvi">
-                                      <ref role="3Tt5mk" to="53m0:6tib4XeIK8P" resolve="context" />
+                                <node concept="2YIFZM" id="5ZcB1GgsZ01" role="2fWi3N">
+                                  <ref role="37wK5l" to="zcip:7NXUkdT9Z01" resolve="getStepObjectKeyForTestEnvironment" />
+                                  <ref role="1Pybhc" to="zcip:7NXUkdT9lK0" resolve="TestEnvironmentGenerationHelper" />
+                                  <node concept="2OqwBi" id="5ZcB1GgsZ05" role="37wK5m">
+                                    <node concept="30H73N" id="5ZcB1GgsZ06" role="2Oq$k0" />
+                                    <node concept="2Xjw5R" id="5ZcB1GgsZ07" role="2OqNvi">
+                                      <node concept="1xMEDy" id="5ZcB1GgsZ08" role="1xVPHs">
+                                        <node concept="chp4Y" id="5ZcB1GgsZ09" role="ri$Ld">
+                                          <ref role="cht4Q" to="53m0:2Yd1qrJOhwF" resolve="ViewModelFeatureTestSuite" />
+                                        </node>
+                                      </node>
                                     </node>
                                   </node>
-                                  <node concept="3zqWPK" id="726f6VabUau" role="2OqNvi">
-                                    <ref role="37wK5l" to="fwln:1MbPAgiZQ5T" resolve="getEffectiveTestContextTypeName" />
+                                  <node concept="2OqwBi" id="5ZcB1GgsUy4" role="37wK5m">
+                                    <node concept="2OqwBi" id="5ZcB1GgsUy5" role="2Oq$k0">
+                                      <node concept="30H73N" id="5ZcB1GgsUy6" role="2Oq$k0" />
+                                      <node concept="3TrEf2" id="5ZcB1GgsUy7" role="2OqNvi">
+                                        <ref role="3Tt5mk" to="53m0:6tib4XeIK8P" resolve="context" />
+                                      </node>
+                                    </node>
+                                    <node concept="3zqWPK" id="726f6VabUau" role="2OqNvi">
+                                      <ref role="37wK5l" to="fwln:1MbPAgiZQ5T" resolve="getEffectiveTestContextTypeName" />
+                                    </node>
                                   </node>
                                 </node>
                               </node>
@@ -10673,8 +10687,13 @@
                           <node concept="2OqwBi" id="5ZcB1GgsNEg" role="37vLTJ">
                             <node concept="1iwH7S" id="5ZcB1GgsMkq" role="2Oq$k0" />
                             <node concept="2g8Xeb" id="5ZcB1GgsOTE" role="2OqNvi">
-                              <node concept="37vLTw" id="5ZcB1GgsPoK" role="2fWi3N">
-                                <ref role="3cqZAo" node="5ZcB1GfWxx3" resolve="testContextType" />
+                              <node concept="2YIFZM" id="5ZcB1GgsZ0b" role="2fWi3N">
+                                <ref role="37wK5l" to="zcip:7NXUkdT9Z01" resolve="getStepObjectKeyForTestEnvironment" />
+                                <ref role="1Pybhc" to="zcip:7NXUkdT9lK0" resolve="TestEnvironmentGenerationHelper" />
+                                <node concept="30H73N" id="5ZcB1GgsZ0f" role="37wK5m" />
+                                <node concept="37vLTw" id="5ZcB1GgsPoK" role="37wK5m">
+                                  <ref role="3cqZAo" node="5ZcB1GfWxx3" resolve="testContextType" />
+                                </node>
                               </node>
                             </node>
                           </node>
@@ -10992,8 +11011,13 @@
                           <node concept="2OqwBi" id="P0m5w1mGgI" role="37vLTJ">
                             <node concept="1iwH7S" id="P0m5w1mGgJ" role="2Oq$k0" />
                             <node concept="2g8Xeb" id="P0m5w1mGgK" role="2OqNvi">
-                              <node concept="37vLTw" id="P0m5w1mGgL" role="2fWi3N">
-                                <ref role="3cqZAo" node="P0m5w1mGgq" resolve="testContextType" />
+                              <node concept="2YIFZM" id="5ZcB1GgsZ0h" role="2fWi3N">
+                                <ref role="37wK5l" to="zcip:7NXUkdT9Z01" resolve="getStepObjectKeyForTestEnvironment" />
+                                <ref role="1Pybhc" to="zcip:7NXUkdT9lK0" resolve="TestEnvironmentGenerationHelper" />
+                                <node concept="30H73N" id="5ZcB1GgsZ0l" role="37wK5m" />
+                                <node concept="37vLTw" id="P0m5w1mGgL" role="37wK5m">
+                                  <ref role="3cqZAo" node="P0m5w1mGgq" resolve="testContextType" />
+                                </node>
                               </node>
                             </node>
                           </node>
@@ -12726,21 +12750,6 @@
                           <node concept="TSZUe" id="3nKDvO$wDAz" role="2OqNvi">
                             <node concept="2GrUjf" id="3nKDvO$wDA$" role="25WWJ7">
                               <ref role="2Gs0qQ" node="3nKDvO$wDAg" resolve="testContext" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="3clFbF" id="3nKDvO$wDA_" role="3cqZAp">
-                        <node concept="37vLTI" id="3nKDvO$wDAA" role="3clFbG">
-                          <node concept="2GrUjf" id="3nKDvO$wDAB" role="37vLTx">
-                            <ref role="2Gs0qQ" node="3nKDvO$wDAg" resolve="testContext" />
-                          </node>
-                          <node concept="2OqwBi" id="3nKDvO$wDAC" role="37vLTJ">
-                            <node concept="1iwH7S" id="3nKDvO$wDAD" role="2Oq$k0" />
-                            <node concept="2g8Xeb" id="3nKDvO$wDAE" role="2OqNvi">
-                              <node concept="37vLTw" id="3nKDvO$wDAF" role="2fWi3N">
-                                <ref role="3cqZAo" node="3nKDvO$wDAk" resolve="testContextType" />
-                              </node>
                             </node>
                           </node>
                         </node>

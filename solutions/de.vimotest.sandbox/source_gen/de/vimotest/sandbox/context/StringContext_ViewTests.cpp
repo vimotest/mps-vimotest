@@ -2,7 +2,6 @@
 #include <string>
 #include <memory>
 #include "StringContext_ViewModelTestEnvironment.h"
-#include "ContextReference_ViewModelTestEnvironment.h"
 #include "StringContext_ViewModel.h"
 #include "StringContext_ViewModelTestEnvironmentImpl.h"
 

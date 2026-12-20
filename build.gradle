@@ -1,4 +1,4 @@
-ext.mpsVersion = "2026.2"
+ext.mpsVersion = "2026.2.1"
 ext.languageName = "vimotest"
 
 ext.mpsPlugins = [ ]

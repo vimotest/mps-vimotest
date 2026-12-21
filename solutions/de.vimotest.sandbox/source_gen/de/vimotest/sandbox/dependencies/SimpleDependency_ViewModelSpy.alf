@@ -20,7 +20,7 @@ class SimpleDependency_ViewModelSpy specializes SimpleDependency_ViewModel {
   
   public LoadViewModelCallInfos : LoadViewModelCallInfo [ * ]  ;
   
-  public LoadViewModel (   in Path: String  ) {
+  public loadViewModel (   in Path: String  ) {
     let callInfo: LoadViewModelCallInfo = new LoadViewModelCallInfo (  );
 
     callInfo.PathValue = Path;

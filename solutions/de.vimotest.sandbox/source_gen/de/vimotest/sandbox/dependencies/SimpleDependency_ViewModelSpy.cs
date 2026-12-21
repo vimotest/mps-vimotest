@@ -31,7 +31,7 @@ namespace dependencies
 
         public System.Collections.Generic.List<dependencies.SimpleDependency_ViewModelSpy.LoadViewModelCallInfo> LoadViewModelCallInfos = new System.Collections.Generic.List<dependencies.SimpleDependency_ViewModelSpy.LoadViewModelCallInfo>();
 
-        public virtual void LoadViewModel(string Path)
+        public override void loadViewModel(string Path)
         {
             dependencies.SimpleDependency_ViewModelSpy.LoadViewModelCallInfo callInfo = new dependencies.SimpleDependency_ViewModelSpy.LoadViewModelCallInfo();
             callInfo.PathValue = Path;

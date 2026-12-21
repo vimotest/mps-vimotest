@@ -16,7 +16,7 @@ namespace dependencies
       std::string PathValue;
     };
     std::vector<LoadViewModelCallInfo> LoadViewModelCallInfos;
-    virtual void LoadViewModel(std::string Path);
+    void loadViewModel(std::string Path) override;
   private:
     std::shared_ptr<SimpleDependency_ViewModel> wrapped;
   };

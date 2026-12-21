@@ -8,6 +8,8 @@
     <use id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml" version="0" />
     <use id="716e8717-88c0-4280-8c16-b4d88567596f" name="de.vimotest.viewmodel.testing" version="1" />
     <use id="13744753-c81f-424a-9c1b-cf8943bf4e86" name="jetbrains.mps.lang.sharedConcepts" version="0" />
+    <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <devkit ref="a2eb3a43-fcc2-4200-80dc-c60110c4862d(jetbrains.mps.devkit.templates)" />
   </languages>
   <imports>
@@ -18415,12 +18417,54 @@
           <property role="P4ACc" value="ceab5195-25ea-4f22-9b92-103b95ca8c0c/1169194658468/1169194664001" />
           <node concept="3zFVjK" id="5MDQaVxNmLw" role="3zH0cK">
             <node concept="3clFbS" id="5MDQaVxNmLx" role="2VODD2">
-              <node concept="3clFbF" id="5MDQaVxNmLB" role="3cqZAp">
-                <node concept="2OqwBi" id="5MDQaVxNmLy" role="3clFbG">
-                  <node concept="3TrcHB" id="5MDQaVxNmL_" role="2OqNvi">
-                    <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+              <node concept="3clFbF" id="3q1rVlQ3Mr" role="3cqZAp">
+                <node concept="3K4zz7" id="3q1rVlQ3Ms" role="3clFbG">
+                  <node concept="2OqwBi" id="3q1rVlQ3Mt" role="3K4Cdx">
+                    <node concept="30H73N" id="3q1rVlQ3Mu" role="2Oq$k0" />
+                    <node concept="1mIQ4w" id="3q1rVlQ3Mv" role="2OqNvi">
+                      <node concept="chp4Y" id="3q1rVlQ3Mw" role="cj9EA">
+                        <ref role="cht4Q" to="at53:6kjlgUuu6dE" resolve="ViewWidgetCommand" />
+                      </node>
+                    </node>
                   </node>
-                  <node concept="30H73N" id="5MDQaVxNmLA" role="2Oq$k0" />
+                  <node concept="2YIFZM" id="3q1rVlQ3Mx" role="3K4E3e">
+                    <ref role="1Pybhc" to="jrwo:2evlxT94KqS" resolve="ViewModelGeneratorNameHelper" />
+                    <ref role="37wK5l" to="jrwo:2evlxT94RVh" resolve="getOperationName" />
+                    <node concept="1PxgMI" id="3q1rVlQ3My" role="37wK5m">
+                      <property role="1BlNFB" value="true" />
+                      <node concept="30H73N" id="3q1rVlQ3Mz" role="1m5AlR" />
+                      <node concept="chp4Y" id="3q1rVlQcFX" role="3oSUPX">
+                        <ref role="cht4Q" to="at53:6kjlgUuu6dE" resolve="ViewWidgetCommand" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3K4zz7" id="3q1rVlQ3M$" role="3K4GZi">
+                    <node concept="2OqwBi" id="3q1rVlQ3M_" role="3K4Cdx">
+                      <node concept="30H73N" id="3q1rVlQ3MA" role="2Oq$k0" />
+                      <node concept="1mIQ4w" id="3q1rVlQ3MB" role="2OqNvi">
+                        <node concept="chp4Y" id="3q1rVlQ3MC" role="cj9EA">
+                          <ref role="cht4Q" to="at53:7ZadkZWNZxB" resolve="AbstractParameterizedCommand" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="2YIFZM" id="3q1rVlQ3MD" role="3K4E3e">
+                      <ref role="1Pybhc" to="jrwo:2evlxT94KqS" resolve="ViewModelGeneratorNameHelper" />
+                      <ref role="37wK5l" to="jrwo:2evlxT95uzf" resolve="getOperationNameForParameterizedCommand" />
+                      <node concept="1PxgMI" id="3q1rVlQ3ME" role="37wK5m">
+                        <property role="1BlNFB" value="true" />
+                        <node concept="30H73N" id="3q1rVlQ3MF" role="1m5AlR" />
+                        <node concept="chp4Y" id="3q1rVlQcFY" role="3oSUPX">
+                          <ref role="cht4Q" to="at53:7ZadkZWNZxB" resolve="AbstractParameterizedCommand" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="2OqwBi" id="3q1rVlQ3MG" role="3K4GZi">
+                      <node concept="30H73N" id="3q1rVlQ3MH" role="2Oq$k0" />
+                      <node concept="3TrcHB" id="3q1rVlQ3MI" role="2OqNvi">
+                        <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                      </node>
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>

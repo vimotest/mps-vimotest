@@ -22,7 +22,8 @@ public class SimpleDependency_ViewModelSpy extends SimpleDependency_ViewModel {
     }
   }
   public List<LoadViewModelCallInfo> LoadViewModelCallInfos = new LinkedList<>();
-  public void LoadViewModel(String Path) {
+  @Override
+  public void loadViewModel(String Path) {
     LoadViewModelCallInfo callInfo = new LoadViewModelCallInfo();
     callInfo.PathValue = Path;
     this.LoadViewModelCallInfos.add(callInfo);

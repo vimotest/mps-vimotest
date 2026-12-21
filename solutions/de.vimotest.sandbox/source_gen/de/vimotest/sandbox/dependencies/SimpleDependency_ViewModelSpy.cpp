@@ -10,7 +10,7 @@ namespace dependencies
   {
     this->wrapped = wrappedObject;
   }
-  void SimpleDependency_ViewModelSpy::LoadViewModel(std::string Path)
+  void SimpleDependency_ViewModelSpy::loadViewModel(std::string Path)
   {
     SimpleDependency_ViewModelSpy::LoadViewModelCallInfo callInfo = { };
     callInfo.PathValue = Path;

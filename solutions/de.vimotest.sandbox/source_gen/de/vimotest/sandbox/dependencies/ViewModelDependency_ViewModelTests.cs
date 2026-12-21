@@ -63,7 +63,7 @@ public class ViewModelDependency_ViewModelTests
     public virtual void then_call_SimpleDependency_ViewModel_LoadViewModel___()
     {
         var spy = this.testEnvironment.getSimpleDependency_ViewModel();
-        for (int callInfoIndex = 0; callInfoIndex <= spy.LoadViewModelCallInfos.Count; callInfoIndex++)
+        for (int callInfoIndex = 1; callInfoIndex <= spy.LoadViewModelCallInfos.Count; callInfoIndex++)
         {
             var callInfo = spy.LoadViewModelCallInfos[callInfoIndex - 1];
             Assert.AreEqual("MyPath", callInfo.PathValue, "SimpleDependency_ViewModel.LoadViewModel Call[" + Convert.ToString(callInfoIndex) + "]: Expected argument value 'Path' is <" + "MyPath" + "> but was <" + callInfo.PathValue + ">");

@@ -54,7 +54,7 @@ public class VerifyDependencyCallViewModelTests_Test {
   }
   public void then_call_Logger_Log___() {
     LoggerSpy spy = this.testEnvironment.getLogger();
-    for (int callInfoIndex = 0; callInfoIndex <= spy.LogCallInfos.size(); callInfoIndex++) {
+    for (int callInfoIndex = 1; callInfoIndex <= spy.LogCallInfos.size(); callInfoIndex++) {
       LoggerSpy.LogCallInfo callInfo = spy.LogCallInfos.get(callInfoIndex - 1);
       Assert.assertEquals("Logger.Log Call[" + Integer.toString(callInfoIndex) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">", "my log", callInfo.messageValue);
     }
@@ -62,7 +62,7 @@ public class VerifyDependencyCallViewModelTests_Test {
   }
   public void then_call_Logger_Log____1() {
     LoggerSpy spy = this.testEnvironment.getLogger();
-    if (3 < spy.LogCallInfos.size()) {
+    if (3 <= spy.LogCallInfos.size()) {
       LoggerSpy.LogCallInfo callInfo = spy.LogCallInfos.get(3 - 1);
       Assert.assertEquals("Logger.Log Call[" + Integer.toString(3) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">", "my log", callInfo.messageValue);
     } else {
@@ -71,7 +71,7 @@ public class VerifyDependencyCallViewModelTests_Test {
   }
   public void then_call_Logger_Log____2() {
     LoggerSpy spy = this.testEnvironment.getLogger();
-    for (int callInfoIndex = 0; callInfoIndex <= spy.LogCallInfos.size(); callInfoIndex++) {
+    for (int callInfoIndex = 1; callInfoIndex <= spy.LogCallInfos.size(); callInfoIndex++) {
       LoggerSpy.LogCallInfo callInfo = spy.LogCallInfos.get(callInfoIndex - 1);
       Assert.assertEquals("Logger.Log Call[" + Integer.toString(callInfoIndex) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">", "my log", callInfo.messageValue);
     }

@@ -87,7 +87,7 @@ class VerifyDependencyCallViewModelTests {
   public then_call_Logger_Log___ (  ) {
     let spy: LoggerSpy = this.testEnvironment.getLogger (  );
 
-    for ( callInfoIndex in 0 .. spy.LogCallInfos->size (  ) ) {
+    for ( callInfoIndex in 1 .. spy.LogCallInfos->size (  ) ) {
       let callInfo: LogCallInfo = spy.LogCallInfos[ callInfoIndex ];
 
       AssertEqualWithMessage ( "my log", callInfo.messageValue, "Logger.Log Call[" + IntegerFunctions:: ToString ( callInfoIndex ) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">" );
@@ -101,7 +101,7 @@ class VerifyDependencyCallViewModelTests {
   public then_call_Logger_Log____1 (  ) {
     let spy: LoggerSpy = this.testEnvironment.getLogger (  );
 
-    if ( 3 < spy.LogCallInfos->size (  ) ) {
+    if ( 3 <= spy.LogCallInfos->size (  ) ) {
       let callInfo: LogCallInfo = spy.LogCallInfos[ 3 ];
 
       AssertEqualWithMessage ( "my log", callInfo.messageValue, "Logger.Log Call[" + IntegerFunctions:: ToString ( 3 ) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">" );
@@ -116,7 +116,7 @@ class VerifyDependencyCallViewModelTests {
   public then_call_Logger_Log____2 (  ) {
     let spy: LoggerSpy = this.testEnvironment.getLogger (  );
 
-    for ( callInfoIndex in 0 .. spy.LogCallInfos->size (  ) ) {
+    for ( callInfoIndex in 1 .. spy.LogCallInfos->size (  ) ) {
       let callInfo: LogCallInfo = spy.LogCallInfos[ callInfoIndex ];
 
       AssertEqualWithMessage ( "my log", callInfo.messageValue, "Logger.Log Call[" + IntegerFunctions:: ToString ( callInfoIndex ) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">" );

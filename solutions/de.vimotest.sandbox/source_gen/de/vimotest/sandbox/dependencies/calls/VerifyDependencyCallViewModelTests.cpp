@@ -76,7 +76,7 @@ namespace dependencies::calls
   void VerifyDependencyCallViewModelTests::then_call_Logger_Log___()
   {
     auto spy = this->testEnvironment->getLogger();
-    for (int callInfoIndex = 0; callInfoIndex <= spy->LogCallInfos.size(); callInfoIndex++)
+    for (int callInfoIndex = 1; callInfoIndex <= spy->LogCallInfos.size(); callInfoIndex++)
     {
       auto& callInfo = spy->LogCallInfos.at(callInfoIndex - 1);
       EXPECT_EQ(std::string("my log"), callInfo.messageValue) << std::string("Logger.Log Call[") + std::to_string(callInfoIndex) + std::string("]: Expected argument value 'message' is <") + std::string("my log") + std::string("> but was <") + callInfo.messageValue + std::string(">");
@@ -86,7 +86,7 @@ namespace dependencies::calls
   void VerifyDependencyCallViewModelTests::then_call_Logger_Log____1()
   {
     auto spy = this->testEnvironment->getLogger();
-    if (3 < spy->LogCallInfos.size())
+    if (3 <= spy->LogCallInfos.size())
     {
       auto& callInfo = spy->LogCallInfos.at(2);
       EXPECT_EQ(std::string("my log"), callInfo.messageValue) << std::string("Logger.Log Call[") + std::to_string(3) + std::string("]: Expected argument value 'message' is <") + std::string("my log") + std::string("> but was <") + callInfo.messageValue + std::string(">");
@@ -99,7 +99,7 @@ namespace dependencies::calls
   void VerifyDependencyCallViewModelTests::then_call_Logger_Log____2()
   {
     auto spy = this->testEnvironment->getLogger();
-    for (int callInfoIndex = 0; callInfoIndex <= spy->LogCallInfos.size(); callInfoIndex++)
+    for (int callInfoIndex = 1; callInfoIndex <= spy->LogCallInfos.size(); callInfoIndex++)
     {
       auto& callInfo = spy->LogCallInfos.at(callInfoIndex - 1);
       EXPECT_EQ(std::string("my log"), callInfo.messageValue) << std::string("Logger.Log Call[") + std::to_string(callInfoIndex) + std::string("]: Expected argument value 'message' is <") + std::string("my log") + std::string("> but was <") + callInfo.messageValue + std::string(">");

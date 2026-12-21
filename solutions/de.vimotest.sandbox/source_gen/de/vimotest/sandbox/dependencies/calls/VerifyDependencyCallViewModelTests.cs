@@ -92,7 +92,7 @@ public class VerifyDependencyCallViewModelTests
     public virtual void then_call_Logger_Log___()
     {
         var spy = this.testEnvironment.getLogger();
-        for (int callInfoIndex = 0; callInfoIndex <= spy.LogCallInfos.Count; callInfoIndex++)
+        for (int callInfoIndex = 1; callInfoIndex <= spy.LogCallInfos.Count; callInfoIndex++)
         {
             var callInfo = spy.LogCallInfos[callInfoIndex - 1];
             Assert.AreEqual("my log", callInfo.messageValue, "Logger.Log Call[" + Convert.ToString(callInfoIndex) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">");
@@ -103,7 +103,7 @@ public class VerifyDependencyCallViewModelTests
     public virtual void then_call_Logger_Log____1()
     {
         var spy = this.testEnvironment.getLogger();
-        if (3 < spy.LogCallInfos.Count)
+        if (3 <= spy.LogCallInfos.Count)
         {
             var callInfo = spy.LogCallInfos[2];
             Assert.AreEqual("my log", callInfo.messageValue, "Logger.Log Call[" + Convert.ToString(3) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">");
@@ -117,7 +117,7 @@ public class VerifyDependencyCallViewModelTests
     public virtual void then_call_Logger_Log____2()
     {
         var spy = this.testEnvironment.getLogger();
-        for (int callInfoIndex = 0; callInfoIndex <= spy.LogCallInfos.Count; callInfoIndex++)
+        for (int callInfoIndex = 1; callInfoIndex <= spy.LogCallInfos.Count; callInfoIndex++)
         {
             var callInfo = spy.LogCallInfos[callInfoIndex - 1];
             Assert.AreEqual("my log", callInfo.messageValue, "Logger.Log Call[" + Convert.ToString(callInfoIndex) + "]: Expected argument value 'message' is <" + "my log" + "> but was <" + callInfo.messageValue + ">");

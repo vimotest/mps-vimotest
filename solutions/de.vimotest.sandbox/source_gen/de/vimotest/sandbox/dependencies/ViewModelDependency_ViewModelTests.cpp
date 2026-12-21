@@ -57,7 +57,7 @@ namespace dependencies
   void ViewModelDependency_ViewModelTests::then_call_SimpleDependency_ViewModel_LoadViewModel___()
   {
     auto spy = this->testEnvironment->getSimpleDependency_ViewModel();
-    for (int callInfoIndex = 0; callInfoIndex <= spy->LoadViewModelCallInfos.size(); callInfoIndex++)
+    for (int callInfoIndex = 1; callInfoIndex <= spy->LoadViewModelCallInfos.size(); callInfoIndex++)
     {
       auto& callInfo = spy->LoadViewModelCallInfos.at(callInfoIndex - 1);
       EXPECT_EQ(std::string("MyPath"), callInfo.PathValue) << std::string("SimpleDependency_ViewModel.LoadViewModel Call[") + std::to_string(callInfoIndex) + std::string("]: Expected argument value 'Path' is <") + std::string("MyPath") + std::string("> but was <") + callInfo.PathValue + std::string(">");

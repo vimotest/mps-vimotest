@@ -63,7 +63,7 @@ class ViewModelDependency_ViewModelTests {
   public then_call_SimpleDependency_ViewModel_LoadViewModel___ (  ) {
     let spy: SimpleDependency_ViewModelSpy = this.testEnvironment.getSimpleDependency_ViewModel (  );
 
-    for ( callInfoIndex in 0 .. spy.LoadViewModelCallInfos->size (  ) ) {
+    for ( callInfoIndex in 1 .. spy.LoadViewModelCallInfos->size (  ) ) {
       let callInfo: LoadViewModelCallInfo = spy.LoadViewModelCallInfos[ callInfoIndex ];
 
       AssertEqualWithMessage ( "MyPath", callInfo.PathValue, "SimpleDependency_ViewModel.LoadViewModel Call[" + IntegerFunctions:: ToString ( callInfoIndex ) + "]: Expected argument value 'Path' is <" + "MyPath" + "> but was <" + callInfo.PathValue + ">" );

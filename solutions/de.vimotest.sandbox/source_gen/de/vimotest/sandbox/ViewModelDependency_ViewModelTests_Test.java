@@ -43,7 +43,7 @@ public class ViewModelDependency_ViewModelTests_Test {
 
   public void then_call_SimpleDependency_ViewModel_LoadViewModel___() {
     SimpleDependency_ViewModelSpy spy = this.testEnvironment.getSimpleDependency_ViewModel();
-    for (int callInfoIndex = 0; callInfoIndex <= spy.LoadViewModelCallInfos.size(); callInfoIndex++) {
+    for (int callInfoIndex = 1; callInfoIndex <= spy.LoadViewModelCallInfos.size(); callInfoIndex++) {
       SimpleDependency_ViewModelSpy.LoadViewModelCallInfo callInfo = spy.LoadViewModelCallInfos.get(callInfoIndex - 1);
       Assert.assertEquals("SimpleDependency_ViewModel.LoadViewModel Call[" + Integer.toString(callInfoIndex) + "]: Expected argument value 'Path' is <" + "MyPath" + "> but was <" + callInfo.PathValue + ">", "MyPath", callInfo.PathValue);
     }

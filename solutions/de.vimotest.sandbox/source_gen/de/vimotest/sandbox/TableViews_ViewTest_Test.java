@@ -60,7 +60,7 @@ public class TableViews_ViewTest_Test {
     Assert.assertEquals("Expected that table view MyElements has 2 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(2), Integer.valueOf(actualRows.size()));
     // {
     TableViews_ViewModelMyElementsRow row0 = actualRows.get(1 - 1);
-    Assert.assertEquals("Expected that table view MyElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(row0.getRowIndex()), row0.getRowIndex());
+    Assert.assertEquals("Expected that table view MyElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(0), row0.getRowIndex());
     Assert.assertTrue("Expected that checkbox Include is checked, but was <" + ((row0.getIsIncludeCheckBoxChecked() ? "checked" : "unchecked")) + ">", row0.getIsIncludeCheckBoxChecked());
     Assert.assertEquals("Expected that label Name has text <" + "A" + ">, but was <" + row0.getNameLabelText() + ">", "A", row0.getNameLabelText());
     Assert.assertEquals("Expected that label Description has text <" + "B" + ">, but was <" + row0.getDescriptionLabelText() + ">", "B", row0.getDescriptionLabelText());
@@ -68,13 +68,13 @@ public class TableViews_ViewTest_Test {
     // }
     // {
     TableViews_ViewModelMyElementsRow row1 = actualRows.get(2 - 1);
-    Assert.assertEquals("Expected that table view MyElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(row1.getRowIndex()), row1.getRowIndex());
+    Assert.assertEquals("Expected that table view MyElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(1), row1.getRowIndex());
     Assert.assertFalse("Expected that checkbox Include is unchecked, but was <" + ((row1.getIsIncludeCheckBoxChecked() ? "checked" : "unchecked")) + ">", row1.getIsIncludeCheckBoxChecked());
     Assert.assertEquals("Expected that label Name has text <" + "C" + ">, but was <" + row1.getNameLabelText() + ">", "C", row1.getNameLabelText());
     Assert.assertEquals("Expected that label Description has text <" + "D" + ">, but was <" + row1.getDescriptionLabelText() + ">", "D", row1.getDescriptionLabelText());
     Assert.assertEquals("Expected that image InfoIcon has " + "image <image_star>" + ", but was <" + row1.getInfoIconImageName() + ">", "image_star", row1.getInfoIconImageName());
     // }
-    Assert.assertEquals("Expected that table view MyElements has selected row with row handle <" + Integer.toString(1) + ">, but was <" + Integer.toString(this.sut.getMyElementsTableSelectedRow()) + ">", Integer.valueOf(this.sut.getMyElementsTableSelectedRow()), this.sut.getMyElementsTableSelectedRow());
+    Assert.assertEquals("Expected that table view MyElements has selected row with row handle <" + Integer.toString(1) + ">, but was <" + Integer.toString(this.sut.getMyElementsTableSelectedRow()) + ">", Integer.valueOf(1), this.sut.getMyElementsTableSelectedRow());
     Assert.assertTrue("Expected table view MyElements is visible, but it was hidden", this.sut.getIsMyElementsTableVisible());
     Assert.assertTrue("Expected table view MyElements is enabled, but it was disabled", this.sut.getIsMyElementsTableEnabled());
     Assert.assertFalse("Expected table column Description is hidden, but it was visible", this.sut.getIsMyElementsTableDescriptionColumnVisible());
@@ -116,12 +116,12 @@ public class TableViews_ViewTest_Test {
     Assert.assertEquals("Expected that table view MyElements has 2 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(2), Integer.valueOf(actualRows.size()));
     // {
     TableViews_ViewModelMyElementsRow row0 = actualRows.get(1 - 1);
-    Assert.assertEquals("Expected that table view MyElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(row0.getRowIndex()), row0.getRowIndex());
+    Assert.assertEquals("Expected that table view MyElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(0), row0.getRowIndex());
     Assert.assertEquals("Expected that label Name has text <" + "A" + ">, but was <" + row0.getNameLabelText() + ">", "A", row0.getNameLabelText());
     // }
     // {
     TableViews_ViewModelMyElementsRow row1 = actualRows.get(2 - 1);
-    Assert.assertEquals("Expected that table view MyElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(row1.getRowIndex()), row1.getRowIndex());
+    Assert.assertEquals("Expected that table view MyElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(1), row1.getRowIndex());
     Assert.assertEquals("Expected that image InfoIcon has " + "image <image_star>" + ", but was <" + row1.getInfoIconImageName() + ">", "image_star", row1.getInfoIconImageName());
     // }
   }

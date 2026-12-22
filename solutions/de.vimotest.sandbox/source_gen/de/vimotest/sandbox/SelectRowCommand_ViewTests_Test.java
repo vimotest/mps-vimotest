@@ -104,12 +104,12 @@ public class SelectRowCommand_ViewTests_Test {
     Assert.assertEquals("Expected that list view MyListViewElements has 2 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(2), Integer.valueOf(actualRows.size()));
     // {
     SelectRowCommand_ViewModelMyListViewElementsRow row0 = actualRows.get(1 - 1);
-    Assert.assertEquals("Expected that list view MyListViewElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(row0.getRowIndex()), row0.getRowIndex());
+    Assert.assertEquals("Expected that list view MyListViewElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(0), row0.getRowIndex());
     Assert.assertEquals("Expected that label Header has text <" + "A" + ">, but was <" + row0.getHeaderLabelText() + ">", "A", row0.getHeaderLabelText());
     // }
     // {
     SelectRowCommand_ViewModelMyListViewElementsRow row1 = actualRows.get(2 - 1);
-    Assert.assertEquals("Expected that list view MyListViewElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(row1.getRowIndex()), row1.getRowIndex());
+    Assert.assertEquals("Expected that list view MyListViewElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(1), row1.getRowIndex());
     Assert.assertEquals("Expected that label Header has text <" + "B" + ">, but was <" + row1.getHeaderLabelText() + ">", "B", row1.getHeaderLabelText());
     // }
   }
@@ -132,12 +132,12 @@ public class SelectRowCommand_ViewTests_Test {
     Assert.assertEquals("Expected that table view MyTableViewElements has 2 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(2), Integer.valueOf(actualRows.size()));
     // {
     SelectRowCommand_ViewModelMyTableViewElementsRow row0 = actualRows.get(1 - 1);
-    Assert.assertEquals("Expected that table view MyTableViewElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(row0.getRowIndex()), row0.getRowIndex());
+    Assert.assertEquals("Expected that table view MyTableViewElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(0), row0.getRowIndex());
     Assert.assertEquals("Expected that label columnCell has text <" + "A" + ">, but was <" + row0.getColumnCellLabelText() + ">", "A", row0.getColumnCellLabelText());
     // }
     // {
     SelectRowCommand_ViewModelMyTableViewElementsRow row1 = actualRows.get(2 - 1);
-    Assert.assertEquals("Expected that table view MyTableViewElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(row1.getRowIndex()), row1.getRowIndex());
+    Assert.assertEquals("Expected that table view MyTableViewElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(1), row1.getRowIndex());
     Assert.assertEquals("Expected that label columnCell has text <" + "B" + ">, but was <" + row1.getColumnCellLabelText() + ">", "B", row1.getColumnCellLabelText());
     // }
   }
@@ -160,14 +160,14 @@ public class SelectRowCommand_ViewTests_Test {
     Assert.assertEquals("Expected that tree view MyTreeViewElements has 2 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(2), Integer.valueOf(actualRows.size()));
     // {
     SelectRowCommand_ViewModelMyTreeViewElementsRow row0 = actualRows.get(1 - 1);
-    Assert.assertEquals("Expected that tree view MyTreeViewElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(row0.getRowIndex()), row0.getRowIndex());
-    Assert.assertEquals("Expected that tree view MyTreeViewElements row at index 0 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row0.getRowDepth()) + ">", Integer.valueOf(row0.getRowDepth()), row0.getRowDepth());
+    Assert.assertEquals("Expected that tree view MyTreeViewElements row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(0), row0.getRowIndex());
+    Assert.assertEquals("Expected that tree view MyTreeViewElements row at index 0 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row0.getRowDepth()) + ">", Integer.valueOf(0), row0.getRowDepth());
     Assert.assertEquals("Expected that label columnCell has text <" + "A" + ">, but was <" + row0.getColumnCellLabelText() + ">", "A", row0.getColumnCellLabelText());
     // }
     // {
     SelectRowCommand_ViewModelMyTreeViewElementsRow row1 = actualRows.get(2 - 1);
-    Assert.assertEquals("Expected that tree view MyTreeViewElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(row1.getRowIndex()), row1.getRowIndex());
-    Assert.assertEquals("Expected that tree view MyTreeViewElements row at index 1 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row1.getRowDepth()) + ">", Integer.valueOf(row1.getRowDepth()), row1.getRowDepth());
+    Assert.assertEquals("Expected that tree view MyTreeViewElements row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(1), row1.getRowIndex());
+    Assert.assertEquals("Expected that tree view MyTreeViewElements row at index 1 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row1.getRowDepth()) + ">", Integer.valueOf(0), row1.getRowDepth());
     Assert.assertEquals("Expected that label columnCell has text <" + "B" + ">, but was <" + row1.getColumnCellLabelText() + ">", "B", row1.getColumnCellLabelText());
     // }
   }
@@ -177,13 +177,13 @@ public class SelectRowCommand_ViewTests_Test {
     // {
     SelectRowCommand_ViewModelMyStringRowHandleTreeViewElementsRow row0 = actualRows.get(1 - 1);
     Assert.assertEquals("Expected that tree view MyStringRowHandleTreeViewElements row at index 0 has rowhandle <ROW_A>, but was <" + row0.getRowHandle() + ">", "ROW_A", row0.getRowHandle());
-    Assert.assertEquals("Expected that tree view MyStringRowHandleTreeViewElements row at index 0 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row0.getRowDepth()) + ">", Integer.valueOf(row0.getRowDepth()), row0.getRowDepth());
+    Assert.assertEquals("Expected that tree view MyStringRowHandleTreeViewElements row at index 0 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row0.getRowDepth()) + ">", Integer.valueOf(0), row0.getRowDepth());
     Assert.assertEquals("Expected that label columnCell has text <" + "A" + ">, but was <" + row0.getColumnCellLabelText() + ">", "A", row0.getColumnCellLabelText());
     // }
     // {
     SelectRowCommand_ViewModelMyStringRowHandleTreeViewElementsRow row1 = actualRows.get(2 - 1);
     Assert.assertEquals("Expected that tree view MyStringRowHandleTreeViewElements row at index 1 has rowhandle <ROW_B>, but was <" + row1.getRowHandle() + ">", "ROW_B", row1.getRowHandle());
-    Assert.assertEquals("Expected that tree view MyStringRowHandleTreeViewElements row at index 1 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row1.getRowDepth()) + ">", Integer.valueOf(row1.getRowDepth()), row1.getRowDepth());
+    Assert.assertEquals("Expected that tree view MyStringRowHandleTreeViewElements row at index 1 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row1.getRowDepth()) + ">", Integer.valueOf(0), row1.getRowDepth());
     Assert.assertEquals("Expected that label columnCell has text <" + "B" + ">, but was <" + row1.getColumnCellLabelText() + ">", "B", row1.getColumnCellLabelText());
     // }
   }

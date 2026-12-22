@@ -87,12 +87,12 @@ public class RowBasedCommand_ViewTests_Test {
     Assert.assertEquals("Expected that list view MyFlags has 2 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(2), Integer.valueOf(actualRows.size()));
     // {
     RowBasedCommand_ViewModelMyFlagsRow row0 = actualRows.get(1 - 1);
-    Assert.assertEquals("Expected that list view MyFlags row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(row0.getRowIndex()), row0.getRowIndex());
+    Assert.assertEquals("Expected that list view MyFlags row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(0), row0.getRowIndex());
     Assert.assertTrue("Expected that checkbox Checkboxes is checked, but was <" + ((row0.getIsCheckboxesCheckBoxChecked() ? "checked" : "unchecked")) + ">", row0.getIsCheckboxesCheckBoxChecked());
     // }
     // {
     RowBasedCommand_ViewModelMyFlagsRow row1 = actualRows.get(2 - 1);
-    Assert.assertEquals("Expected that list view MyFlags row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(row1.getRowIndex()), row1.getRowIndex());
+    Assert.assertEquals("Expected that list view MyFlags row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(1), row1.getRowIndex());
     Assert.assertFalse("Expected that checkbox Checkboxes is unchecked, but was <" + ((row1.getIsCheckboxesCheckBoxChecked() ? "checked" : "unchecked")) + ">", row1.getIsCheckboxesCheckBoxChecked());
     // }
   }
@@ -101,7 +101,7 @@ public class RowBasedCommand_ViewTests_Test {
     Assert.assertEquals("Expected that table view MyComboBoxes has 2 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(2), Integer.valueOf(actualRows.size()));
     // {
     RowBasedCommand_ViewModelMyComboBoxesRow row0 = actualRows.get(1 - 1);
-    Assert.assertEquals("Expected that table view MyComboBoxes row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(row0.getRowIndex()), row0.getRowIndex());
+    Assert.assertEquals("Expected that table view MyComboBoxes row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(0), row0.getRowIndex());
     List<String> actualRow0FreeTextComboBoxesEntries = row0.getFreeTextComboBoxesComboBoxEntries();
     Assert.assertEquals("Expected that combobox FreeTextComboBoxes has 0 entries, but has " + Integer.toString(actualRow0FreeTextComboBoxesEntries.size()), Integer.valueOf(0), Integer.valueOf(actualRow0FreeTextComboBoxesEntries.size()));
     Assert.assertEquals("Expected that combobox FreeTextComboBoxes has " + "no selection" + ", but was <" + row0.getFreeTextComboBoxesComboBoxSelectedEntry() + ">", "", row0.getFreeTextComboBoxesComboBoxSelectedEntry());
@@ -115,7 +115,7 @@ public class RowBasedCommand_ViewTests_Test {
     // }
     // {
     RowBasedCommand_ViewModelMyComboBoxesRow row1 = actualRows.get(2 - 1);
-    Assert.assertEquals("Expected that table view MyComboBoxes row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(row1.getRowIndex()), row1.getRowIndex());
+    Assert.assertEquals("Expected that table view MyComboBoxes row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(1), row1.getRowIndex());
     List<String> actualRow1FreeTextComboBoxesEntries = row1.getFreeTextComboBoxesComboBoxEntries();
     Assert.assertEquals("Expected that combobox FreeTextComboBoxes has 0 entries, but has " + Integer.toString(actualRow1FreeTextComboBoxesEntries.size()), Integer.valueOf(0), Integer.valueOf(actualRow1FreeTextComboBoxesEntries.size()));
     Assert.assertEquals("Expected that combobox FreeTextComboBoxes has " + "no selection" + ", but was <" + row1.getFreeTextComboBoxesComboBoxSelectedEntry() + ">", "", row1.getFreeTextComboBoxesComboBoxSelectedEntry());
@@ -133,14 +133,14 @@ public class RowBasedCommand_ViewTests_Test {
     Assert.assertEquals("Expected that tree view MyStandardControls has 2 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(2), Integer.valueOf(actualRows.size()));
     // {
     RowBasedCommand_ViewModelMyStandardControlsRow row0 = actualRows.get(1 - 1);
-    Assert.assertEquals("Expected that tree view MyStandardControls row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(row0.getRowIndex()), row0.getRowIndex());
-    Assert.assertEquals("Expected that tree view MyStandardControls row at index 0 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row0.getRowDepth()) + ">", Integer.valueOf(row0.getRowDepth()), row0.getRowDepth());
+    Assert.assertEquals("Expected that tree view MyStandardControls row at index 0 has rowhandle <0>, but was <" + Integer.toString(row0.getRowIndex()) + ">", Integer.valueOf(0), row0.getRowIndex());
+    Assert.assertEquals("Expected that tree view MyStandardControls row at index 0 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row0.getRowDepth()) + ">", Integer.valueOf(0), row0.getRowDepth());
     Assert.assertEquals("Expected that textbox TextBoxes has text <" + "A" + ">, but was <" + row0.getTextBoxesTextBoxText() + ">", "A", row0.getTextBoxesTextBoxText());
     // }
     // {
     RowBasedCommand_ViewModelMyStandardControlsRow row1 = actualRows.get(2 - 1);
-    Assert.assertEquals("Expected that tree view MyStandardControls row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(row1.getRowIndex()), row1.getRowIndex());
-    Assert.assertEquals("Expected that tree view MyStandardControls row at index 1 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row1.getRowDepth()) + ">", Integer.valueOf(row1.getRowDepth()), row1.getRowDepth());
+    Assert.assertEquals("Expected that tree view MyStandardControls row at index 1 has rowhandle <1>, but was <" + Integer.toString(row1.getRowIndex()) + ">", Integer.valueOf(1), row1.getRowIndex());
+    Assert.assertEquals("Expected that tree view MyStandardControls row at index 1 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row1.getRowDepth()) + ">", Integer.valueOf(0), row1.getRowDepth());
     Assert.assertEquals("Expected that textbox TextBoxes has text <" + "B" + ">, but was <" + row1.getTextBoxesTextBoxText() + ">", "B", row1.getTextBoxesTextBoxText());
     // }
   }

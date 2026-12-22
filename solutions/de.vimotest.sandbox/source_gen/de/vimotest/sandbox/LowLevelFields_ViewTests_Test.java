@@ -69,7 +69,7 @@ public class LowLevelFields_ViewTests_Test {
     Assert.assertTrue("Expected field 'MyBool' has boolean value <true>, but it was <" + ((this.sut.getMyBool() ? "true" : "false")) + ">", this.sut.getMyBool());
   }
   public void then_MyInt_is_42() {
-    Assert.assertEquals("Expected field 'MyInt' has numeric value <42>, but it was <" + Integer.toString(this.sut.getMyInt()) + ">", Integer.valueOf(this.sut.getMyInt()), this.sut.getMyInt());
+    Assert.assertEquals("Expected field 'MyInt' has numeric value <42>, but it was <" + Integer.toString(this.sut.getMyInt()) + ">", Integer.valueOf(42), this.sut.getMyInt());
   }
   public void then_MyString_is_text_() {
     Assert.assertEquals("Expected field 'MyString' has value <" + "text" + ">, but it was <" + this.sut.getMyString() + ">", "text", this.sut.getMyString());
@@ -143,9 +143,9 @@ public class LowLevelFields_ViewTests_Test {
     // {
     LowLevelFields_ViewModelCustomTreeRowFieldRow row0 = actualRows.get(1 - 1);
     Assert.assertEquals("Expected that tree view CustomTreeRowField row at index 0 has rowhandle <9>, but was <" + row0.getRowHandle() + ">", "9", row0.getRowHandle());
-    Assert.assertEquals("Expected that tree view CustomTreeRowField row at index 0 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row0.getRowDepth()) + ">", Integer.valueOf(row0.getRowDepth()), row0.getRowDepth());
+    Assert.assertEquals("Expected that tree view CustomTreeRowField row at index 0 has parent rowhandle <" + Integer.toString(0) + ">, but was <" + Integer.toString(row0.getRowDepth()) + ">", Integer.valueOf(0), row0.getRowDepth());
     Assert.assertEquals("Expected that label Header has text <" + "" + ">, but was <" + row0.getHeaderLabelText() + ">", "", row0.getHeaderLabelText());
-    Assert.assertEquals("Expected field 'AdditionalInt' has numeric value <42>, but it was <" + Integer.toString(row0.getAdditionalInt()) + ">", Integer.valueOf(row0.getAdditionalInt()), row0.getAdditionalInt());
+    Assert.assertEquals("Expected field 'AdditionalInt' has numeric value <42>, but it was <" + Integer.toString(row0.getAdditionalInt()) + ">", Integer.valueOf(42), row0.getAdditionalInt());
     // }
   }
 }

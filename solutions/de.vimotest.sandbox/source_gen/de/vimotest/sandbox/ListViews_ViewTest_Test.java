@@ -15,6 +15,9 @@ import de.vimotest.sandbox.widgetassertions.ListViews_ViewModelMyCheckboxesRow;
 import de.vimotest.sandbox.widgetassertions.ListViews_ViewModelMyStringRowHandlesRow;
 import de.vimotest.sandbox.widgetassertions.ListViews_ViewModelMyListWithMultiRowSelectionRow;
 import de.vimotest.sandbox.widgetassertions.ListViews_ViewModelMyButtonsRow;
+import de.vimotest.sandbox.widgetassertions.ListViews_ViewModelMyRadioButtonsRow;
+import de.vimotest.sandbox.widgetassertions.ConvertOptionToString;
+import de.vimotest.sandbox.widgetassertions.ListViews_ViewModelOptionOption;
 
 public class ListViews_ViewTest_Test {
   private ListViews_ViewModel sut;
@@ -42,9 +45,15 @@ public class ListViews_ViewTest_Test {
     this.then_MyListOfLabel_has_4_rows_1();
   }
   @Test
-  public void test_List_of_Buttons_given_when_then_MyButtons_has_0_rows() throws Exception {
+  public void test_List_of_Buttons_given_when_then_MyButtons_has_1_rows() throws Exception {
     this.BuildSut();
-    this.then_MyButtons_has_0_rows();
+    this.then_MyButtons_has_1_rows();
+  }
+  @Test
+  public void test_List_of_Radio_Buttons_options_known_at_runtime_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B() throws Exception {
+    this.BuildSut();
+    this.when_select_row_OPTION_B_in_MyRadioButtons();
+    this.then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B();
   }
   @BeforeEach
   public void setUp() {
@@ -62,6 +71,9 @@ public class ListViews_ViewTest_Test {
   public void given_empty_context() {
   }
 
+  public void when_select_row_OPTION_B_in_MyRadioButtons() {
+    this.sut.myRadioButtonsListRowSelected("OPTION_B");
+  }
 
   public void then_MyListOfLabel_has_4_rows_and_selected_row_index_3() {
     List<ListViews_ViewModelMyListOfLabelRow> actualRows = this.sut.getMyListOfLabelListRows();
@@ -209,8 +221,31 @@ public class ListViews_ViewTest_Test {
     Assert.assertTrue("Expected label My Value is visible, but it was hidden", row3.getIsMyValueLabelVisible());
     // }
   }
-  public void then_MyButtons_has_0_rows() {
+  public void then_MyButtons_has_1_rows() {
     List<ListViews_ViewModelMyButtonsRow> actualRows = this.sut.getMyButtonsListRows();
-    Assert.assertEquals("Expected that list view MyButtons has 0 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(0), Integer.valueOf(actualRows.size()));
+    Assert.assertEquals("Expected that list view MyButtons has 1 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(1), Integer.valueOf(actualRows.size()));
+    // {
+    ListViews_ViewModelMyButtonsRow row0 = actualRows.get(1 - 1);
+    // }
+  }
+  public void then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B() {
+    List<ListViews_ViewModelMyRadioButtonsRow> actualRows = this.sut.getMyRadioButtonsListRows();
+    Assert.assertEquals("Expected that list view MyRadioButtons has 3 rows, but has " + Integer.toString(actualRows.size()), Integer.valueOf(3), Integer.valueOf(actualRows.size()));
+    // {
+    ListViews_ViewModelMyRadioButtonsRow row0 = actualRows.get(1 - 1);
+    Assert.assertEquals("Expected that list view MyRadioButtons row at index 0 has rowhandle <OPTION_A>, but was <" + row0.getRowHandle() + ">", "OPTION_A", row0.getRowHandle());
+    Assert.assertTrue("Expected radio button group Option is enabled, but it was disabled", row0.getIsOptionRadioButtonGroupEnabled());
+    // }
+    // {
+    ListViews_ViewModelMyRadioButtonsRow row1 = actualRows.get(2 - 1);
+    Assert.assertEquals("Expected that list view MyRadioButtons row at index 1 has rowhandle <OPTION_B>, but was <" + row1.getRowHandle() + ">", "OPTION_B", row1.getRowHandle());
+    Assert.assertEquals("Expected that radio button group Option has selected option <" + "Option" + ">, but was <" + ConvertOptionToString.convertOptionToString(row1.getOptionRadioButtonGroupSelectedEntry()) + ">", ListViews_ViewModelOptionOption.Option, row1.getOptionRadioButtonGroupSelectedEntry());
+    // }
+    // {
+    ListViews_ViewModelMyRadioButtonsRow row2 = actualRows.get(3 - 1);
+    Assert.assertEquals("Expected that list view MyRadioButtons row at index 2 has rowhandle <OPTION_C>, but was <" + row2.getRowHandle() + ">", "OPTION_C", row2.getRowHandle());
+    Assert.assertTrue("Expected radio button group Option is enabled, but it was disabled", row2.getIsOptionRadioButtonGroupEnabled());
+    // }
+    Assert.assertEquals("Expected that list view MyRadioButtons has selected row with row handle <" + "OPTION_B" + ">, but was <" + this.sut.getMyRadioButtonsListSelectedRow() + ">", "OPTION_B", this.sut.getMyRadioButtonsListSelectedRow());
   }
 }

@@ -74,13 +74,28 @@ public class ListViews_ViewTest
     Scenario: List of Buttons
       given:
        when:
-       then: MyButtons has 0 rows
+       then: MyButtons has 1 rows
    */
     [Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod]
-    public void List_of_Buttons_given_when_then_MyButtons_has_0_rows()
+    public void List_of_Buttons_given_when_then_MyButtons_has_1_rows()
     {
         this.BuildSut();
-        this.then_MyButtons_has_0_rows();
+        this.then_MyButtons_has_1_rows();
+    }
+
+    /*
+
+    Scenario: List of Radio Buttons (options known at runtime)
+      given:
+       when: select row OPTION_B in MyRadioButtons
+       then: MyRadioButtons has 3 rows and selected row handle OPTION_B
+   */
+    [Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod]
+    public void List_of_Radio_Buttons_options_known_at_runtime_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B()
+    {
+        this.BuildSut();
+        this.when_select_row_OPTION_B_in_MyRadioButtons();
+        this.then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B();
     }
 
     protected virtual void BuildSut()
@@ -91,6 +106,12 @@ public class ListViews_ViewTest
     // Given Helper Definitions
     public virtual void given_empty_context()
     {
+    }
+
+    // When Helper Definitions
+    public virtual void when_select_row_OPTION_B_in_MyRadioButtons()
+    {
+        this.sut.myRadioButtonsListRowSelected("OPTION_B");
     }
 
     // Then Helper Definitions
@@ -276,9 +297,38 @@ public class ListViews_ViewTest
         }
     }
 
-    public virtual void then_MyButtons_has_0_rows()
+    public virtual void then_MyButtons_has_1_rows()
     {
         var actualRows = this.sut.getMyButtonsListRows();
-        Assert.AreEqual(0, actualRows.Count, "Expected that list view MyButtons has 0 rows, but has " + Convert.ToString(actualRows.Count));
+        Assert.AreEqual(1, actualRows.Count, "Expected that list view MyButtons has 1 rows, but has " + Convert.ToString(actualRows.Count));
+
+        {
+            var row0 = actualRows[0];
+        }
+    }
+
+    public virtual void then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B()
+    {
+        var actualRows = this.sut.getMyRadioButtonsListRows();
+        Assert.AreEqual(3, actualRows.Count, "Expected that list view MyRadioButtons has 3 rows, but has " + Convert.ToString(actualRows.Count));
+
+        {
+            var row0 = actualRows[0];
+            Assert.AreEqual("OPTION_A", row0.getRowHandle(), "Expected that list view MyRadioButtons row at index 0 has rowhandle <OPTION_A>, but was <" + row0.getRowHandle() + ">");
+            Assert.IsTrue(row0.getIsOptionRadioButtonGroupEnabled(), "Expected radio button group Option is enabled, but it was disabled");
+        }
+
+        {
+            var row1 = actualRows[1];
+            Assert.AreEqual("OPTION_B", row1.getRowHandle(), "Expected that list view MyRadioButtons row at index 1 has rowhandle <OPTION_B>, but was <" + row1.getRowHandle() + ">");
+            Assert.AreEqual(widgetassertions.ListViews_ViewModelOptionOption.Option, row1.getOptionRadioButtonGroupSelectedEntry(), "Expected that radio button group Option has selected option <" + "Option" + ">, but was <" + ConvertOptionToString.Execute(row1.getOptionRadioButtonGroupSelectedEntry()) + ">");
+        }
+
+        {
+            var row2 = actualRows[2];
+            Assert.AreEqual("OPTION_C", row2.getRowHandle(), "Expected that list view MyRadioButtons row at index 2 has rowhandle <OPTION_C>, but was <" + row2.getRowHandle() + ">");
+            Assert.IsTrue(row2.getIsOptionRadioButtonGroupEnabled(), "Expected radio button group Option is enabled, but it was disabled");
+        }
+        Assert.AreEqual("OPTION_B", this.sut.getMyRadioButtonsListSelectedRow(), "Expected that list view MyRadioButtons has selected row with row handle <" + "OPTION_B" + ">, but was <" + this.sut.getMyRadioButtonsListSelectedRow() + ">");
     }
 }

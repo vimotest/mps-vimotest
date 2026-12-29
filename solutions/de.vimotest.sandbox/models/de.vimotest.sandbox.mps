@@ -385,6 +385,7 @@
         <property id="1008128444466031715" name="hasParameters" index="2hCfGp" />
       </concept>
       <concept id="885291782481719619" name="de.vimotest.viewmodel.structure.ViewWidgetFeature" flags="ng" index="25b05G">
+        <property id="5555266676524596437" name="inherentSupport" index="2VM7_e" />
         <property id="5555266676524595291" name="supported" index="2VM7R0" />
         <property id="639199083141310092" name="ignoreInherentSupport" index="3VI$ax" />
       </concept>
@@ -458,6 +459,9 @@
         <child id="471139930089728147" name="textFeature" index="E2vJm" />
         <child id="471139930095592890" name="widgetType" index="Ek7rZ" />
         <child id="471139930095530076" name="visibilityFeature" index="Ekmcp" />
+      </concept>
+      <concept id="471139930095587178" name="de.vimotest.viewmodel.structure.ITableColumn" flags="ngI" index="Ek5KJ">
+        <property id="134781560953461132" name="header" index="2neoUh" />
       </concept>
       <concept id="7095654166980011885" name="de.vimotest.viewmodel.structure.StandardDependency" flags="ng" index="2PDviN" />
       <concept id="7095654166980083171" name="de.vimotest.viewmodel.structure.DependencySection" flags="ng" index="2PDISX">
@@ -1351,6 +1355,47 @@
         <node concept="1i$ol" id="dqDTtmg9Tv" role="1uGH_" />
         <node concept="C4FCg" id="dqDTtmg9Tx" role="1i$o7" />
         <node concept="C4FCh" id="dqDTtmg9Tz" role="1i$o0" />
+      </node>
+      <node concept="1i$o6" id="6iSZp$5i0mE" role="103ZUC">
+        <property role="TrG5h" value="MyRadioButtons" />
+        <node concept="3KuuI3" id="6iSZp$5i0mO" role="1rSL7">
+          <property role="2VM7R0" value="true" />
+          <property role="2VM7_e" value="true" />
+          <node concept="3D8xT1" id="6iSZp$5i0mP" role="3D86r8">
+            <property role="34jNyx" value="1RiAxJSewmn/StringRowHandle" />
+          </node>
+          <node concept="3D8CoO" id="6iSZp$5i0mQ" role="3D86r9" />
+        </node>
+        <node concept="2nep4R" id="6iSZp$5i0mR" role="2MLTWm">
+          <property role="2neoUh" value="Option" />
+          <node concept="39$Fqc" id="6iSZp$5oCCI" role="2nerJI">
+            <property role="2ejQmt" value="true" />
+            <property role="TrG5h" value="Option" />
+            <node concept="7cNxT" id="6iSZp$5oCCJ" role="39$Fqd">
+              <property role="2VM7R0" value="true" />
+              <property role="2VM7_e" value="true" />
+            </node>
+            <node concept="C4FCg" id="6iSZp$5oCCK" role="39$Fqa" />
+            <node concept="C4FCh" id="6iSZp$5oCCL" role="39$Fqb">
+              <property role="2VM7R0" value="true" />
+            </node>
+            <node concept="992OH" id="6iSZp$5oCCM" role="39$FNk">
+              <property role="TrG5h" value="Option" />
+              <node concept="C4FCg" id="6iSZp$5oCCN" role="992OM" />
+              <node concept="C4FCh" id="6iSZp$5oCCO" role="992OL">
+                <property role="2VM7R0" value="false" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1i$ol" id="6iSZp$5i0n8" role="1uGH_">
+          <property role="2VM7R0" value="true" />
+        </node>
+        <node concept="C4FCg" id="6iSZp$5i0n9" role="1i$o7" />
+        <node concept="C4FCh" id="6iSZp$5i0na" role="1i$o0" />
+        <node concept="3Vw88G" id="6iSZp$5i0nb" role="2WDutG">
+          <property role="TrG5h" value="MyRadioButtons RowSelected" />
+        </node>
       </node>
     </node>
   </node>
@@ -2655,6 +2700,78 @@
                 <node concept="1EpGR1" id="dqDTtmg9Uy" role="1EpBIj">
                   <ref role="1EpG3m" node="dqDTtmg9Tf" />
                 </node>
+                <node concept="CNEhi" id="6iSZp$5i0mA" role="3o2WtG">
+                  <node concept="1NuoHz" id="6iSZp$5i0mB" role="CNE8S">
+                    <ref role="3elmOO" node="dqDTtmg9T_" resolve="Buttons" />
+                    <node concept="2X2XOa" id="6iSZp$5i0mD" role="1NuoHy" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3LKzX3" id="6iSZp$5i0nc" role="30n1Qb">
+      <property role="TrG5h" value="List of Radio Buttons (options known at runtime)" />
+      <node concept="1s$VFG" id="6iSZp$5i0nf" role="1s$QAY">
+        <node concept="DUd5q" id="6iSZp$5i0nk" role="1s$QAM">
+          <node concept="3eaLts" id="6iSZp$5i0nl" role="DUiS9">
+            <property role="3_VSTZ" value="OPTION_B" />
+            <ref role="3ucQsQ" node="6iSZp$5i0mE" resolve="MyRadioButtons" />
+          </node>
+        </node>
+        <node concept="DUd2R" id="6iSZp$5i0nm" role="1s$QAX">
+          <node concept="30nzp_" id="6iSZp$5i0nn" role="DUiSb">
+            <ref role="30nzpS" node="6iSZp$5i0mE" resolve="MyRadioButtons" />
+            <node concept="1i$re" id="6iSZp$5i0no" role="30nDbQ">
+              <node concept="1i$qk" id="6iSZp$5i0nq" role="1i$rf">
+                <node concept="1EpGR1" id="6iSZp$5i0nr" role="1EpBIj">
+                  <ref role="1EpG3m" node="6iSZp$5i0mR" />
+                </node>
+                <node concept="CNEhi" id="6iSZp$5i0ns" role="3o2WtG">
+                  <property role="3_VSTS" value="0" />
+                  <property role="3_VSTZ" value="OPTION_A" />
+                  <node concept="1NuoHz" id="6iSZp$5i0nt" role="CNE8S">
+                    <ref role="3elmOO" node="6iSZp$5oCCI" resolve="Option" />
+                    <node concept="39$FsU" id="6iSZp$5oCCP" role="1NuoHy">
+                      <node concept="992RU" id="6iSZp$5oCCR" role="3qAlNM" />
+                      <node concept="35STUl" id="6iSZp$5FWOB" role="39$FsV">
+                        <property role="3XJMQh" value="true" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="CNEhi" id="6iSZp$5i0nz" role="3o2WtG">
+                  <property role="3_VSTS" value="1" />
+                  <property role="3_VSTZ" value="OPTION_B" />
+                  <node concept="1NuoHz" id="6iSZp$5i0n$" role="CNE8S">
+                    <ref role="3elmOO" node="6iSZp$5oCCI" resolve="Option" />
+                    <node concept="39$FsU" id="6iSZp$5oCCS" role="1NuoHy">
+                      <node concept="992RU" id="6iSZp$5oCCV" role="3qAlNM" />
+                      <node concept="7cN$h" id="6iSZp$5_mkk" role="39$FsV">
+                        <property role="bzaSH" value="Option" />
+                        <ref role="1B0EOZ" node="6iSZp$5oCCM" resolve="Option" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="CNEhi" id="6iSZp$5i0nE" role="3o2WtG">
+                  <property role="3_VSTS" value="2" />
+                  <property role="3_VSTZ" value="OPTION_C" />
+                  <node concept="1NuoHz" id="6iSZp$5i0nF" role="CNE8S">
+                    <ref role="3elmOO" node="6iSZp$5oCCI" resolve="Option" />
+                    <node concept="39$FsU" id="6iSZp$5oCCW" role="1NuoHy">
+                      <node concept="992RU" id="6iSZp$5oCCY" role="3qAlNM" />
+                      <node concept="35STUl" id="6iSZp$5FWOC" role="39$FsV">
+                        <property role="3XJMQh" value="true" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="1i$ql" id="6iSZp$5i0nL" role="1i$rf">
+                <property role="3_VSTZ" value="OPTION_B" />
               </node>
             </node>
           </node>

@@ -7,6 +7,7 @@
 #include "ListViews_ViewModelMyStringRowHandlesRow.h"
 #include "ListViews_ViewModelMyListWithMultiRowSelectionRow.h"
 #include "ListViews_ViewModelMyButtonsRow.h"
+#include "ListViews_ViewModelMyRadioButtonsRow.h"
 #include <string>
 
 namespace widgetassertions
@@ -79,7 +80,18 @@ namespace widgetassertions
   {
     return this->MyButtonsListRows;
   }
+  std::vector<std::shared_ptr<ListViews_ViewModelMyRadioButtonsRow>> ListViews_ViewModel::getMyRadioButtonsListRows()
+  {
+    return this->MyRadioButtonsListRows;
+  }
+  std::string ListViews_ViewModel::getMyRadioButtonsListSelectedRow()
+  {
+    return this->MyRadioButtonsListSelectedRow;
+  }
   void ListViews_ViewModel::buttonsButtonClicked(int rowIndex)
+  {
+  }
+  void ListViews_ViewModel::myRadioButtonsListRowSelected(std::string rowHandle)
   {
   }
 }

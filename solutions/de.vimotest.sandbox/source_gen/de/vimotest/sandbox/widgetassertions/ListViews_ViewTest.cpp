@@ -1,14 +1,17 @@
 #include <gtest/gtest.h>
 #include <memory>
 #include "ListViews_ViewModelTestEnvironment.h"
-#include "ListViews_ViewModel.h"
 #include <string>
+#include "ListViews_ViewModel.h"
 #include <vector>
 #include "ListViews_ViewModelMyListOfLabelRow.h"
 #include "ListViews_ViewModelMyListOfImagesRow.h"
 #include "ListViews_ViewModelMyCheckboxesRow.h"
 #include "ListViews_ViewModelMyStringRowHandlesRow.h"
 #include "ListViews_ViewModelMyListWithMultiRowSelectionRow.h"
+#include "ListViews_ViewModelMyRadioButtonsRow.h"
+#include "convertOptionToString.hpp"
+#include "ListViews_ViewModelOptionOption.h"
 #include "ListViews_ViewModelTestEnvironmentImpl.h"
 
 namespace widgetassertions
@@ -21,6 +24,8 @@ namespace widgetassertions
     virtual void BuildSut();
     // Given Helper Definitions
     virtual void given_empty_context();
+    // When Helper Definitions
+    virtual void when_select_row_OPTION_B_in_MyRadioButtons();
     // Then Helper Definitions
     virtual void then_MyListOfLabel_has_4_rows_and_selected_row_index_3();
     virtual void then_MyListOfImages_has_2_rows();
@@ -29,7 +34,8 @@ namespace widgetassertions
     virtual void then_MyListWithMultiRowSelection_has_3_rows_and_selected_row_indices_0_2_();
     virtual void then_MyListOfLabel_has_4_rows();
     virtual void then_MyListOfLabel_has_4_rows_1();
-    virtual void then_MyButtons_has_0_rows();
+    virtual void then_MyButtons_has_1_rows();
+    virtual void then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B();
   protected:
     void SetUp() override;
   };
@@ -75,11 +81,21 @@ namespace widgetassertions
   /// Scenario: List of Buttons
   ///   given:
   ///    when:
-  ///    then: MyButtons has 0 rows
-  TEST_F(ListViews_ViewTest, List_of_Buttons_given_when_then_MyButtons_has_0_rows)
+  ///    then: MyButtons has 1 rows
+  TEST_F(ListViews_ViewTest, List_of_Buttons_given_when_then_MyButtons_has_1_rows)
   {
     this->BuildSut();
-    this->then_MyButtons_has_0_rows();
+    this->then_MyButtons_has_1_rows();
+  }
+  /// Scenario: List of Radio Buttons (options known at runtime)
+  ///   given:
+  ///    when: select row OPTION_B in MyRadioButtons
+  ///    then: MyRadioButtons has 3 rows and selected row handle OPTION_B
+  TEST_F(ListViews_ViewTest, List_of_Radio_Buttons_options_known_at_runtime_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B)
+  {
+    this->BuildSut();
+    this->when_select_row_OPTION_B_in_MyRadioButtons();
+    this->then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B();
   }
   void ListViews_ViewTest::BuildSut()
   {
@@ -87,6 +103,10 @@ namespace widgetassertions
   }
   void ListViews_ViewTest::given_empty_context()
   {
+  }
+  void ListViews_ViewTest::when_select_row_OPTION_B_in_MyRadioButtons()
+  {
+    this->sut->myRadioButtonsListRowSelected(std::string("OPTION_B"));
   }
   void ListViews_ViewTest::then_MyListOfLabel_has_4_rows_and_selected_row_index_3()
   {
@@ -241,9 +261,33 @@ namespace widgetassertions
     EXPECT_TRUE(row3->getIsMyValueLabelVisible()) << std::string("Expected label My Value is visible, but it was hidden");
     // }
   }
-  void ListViews_ViewTest::then_MyButtons_has_0_rows()
+  void ListViews_ViewTest::then_MyButtons_has_1_rows()
   {
     auto actualRows = this->sut->getMyButtonsListRows();
-    EXPECT_EQ(0, actualRows.size()) << std::string("Expected that list view MyButtons has 0 rows, but has ") + std::to_string(actualRows.size());
+    EXPECT_EQ(1, actualRows.size()) << std::string("Expected that list view MyButtons has 1 rows, but has ") + std::to_string(actualRows.size());
+    // {
+    auto& row0 = actualRows.at(0);
+    // }
+  }
+  void ListViews_ViewTest::then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B()
+  {
+    auto actualRows = this->sut->getMyRadioButtonsListRows();
+    EXPECT_EQ(3, actualRows.size()) << std::string("Expected that list view MyRadioButtons has 3 rows, but has ") + std::to_string(actualRows.size());
+    // {
+    auto& row0 = actualRows.at(0);
+    EXPECT_EQ(std::string("OPTION_A"), row0->getRowHandle()) << std::string("Expected that list view MyRadioButtons row at index 0 has rowhandle <OPTION_A>, but was <") + row0->getRowHandle() + std::string(">");
+    EXPECT_TRUE(row0->getIsOptionRadioButtonGroupEnabled()) << std::string("Expected radio button group Option is enabled, but it was disabled");
+    // }
+    // {
+    auto& row1 = actualRows.at(1);
+    EXPECT_EQ(std::string("OPTION_B"), row1->getRowHandle()) << std::string("Expected that list view MyRadioButtons row at index 1 has rowhandle <OPTION_B>, but was <") + row1->getRowHandle() + std::string(">");
+    EXPECT_EQ(widgetassertions::ListViews_ViewModelOptionOption::Option, row1->getOptionRadioButtonGroupSelectedEntry()) << std::string("Expected that radio button group Option has selected option <") + std::string("Option") + std::string(">, but was <") + widgetassertions::convertOptionToString(row1->getOptionRadioButtonGroupSelectedEntry()) + std::string(">");
+    // }
+    // {
+    auto& row2 = actualRows.at(2);
+    EXPECT_EQ(std::string("OPTION_C"), row2->getRowHandle()) << std::string("Expected that list view MyRadioButtons row at index 2 has rowhandle <OPTION_C>, but was <") + row2->getRowHandle() + std::string(">");
+    EXPECT_TRUE(row2->getIsOptionRadioButtonGroupEnabled()) << std::string("Expected radio button group Option is enabled, but it was disabled");
+    // }
+    EXPECT_EQ(std::string("OPTION_B"), this->sut->getMyRadioButtonsListSelectedRow()) << std::string("Expected that list view MyRadioButtons has selected row with row handle <") + std::string("OPTION_B") + std::string(">, but was <") + this->sut->getMyRadioButtonsListSelectedRow() + std::string(">");
   }
 }

@@ -102,6 +102,8 @@ jobs:
       # Build Java Programs
       - name: Build Java Sandbox
         run: sh ./gradlew buildJavaSandboxProject
+      - name: Test Java Sandbox
+        run: sh ./gradlew testJavaSandboxProject
 
   buildCpp:
     runs-on: ubuntu-latest
@@ -136,6 +138,8 @@ jobs:
       # Build C++ Programs
       - name: Build C++ Sandbox
         run: sh ./gradlew buildCppSandboxProject
+      - name: Test C++ Sandbox
+        run: sh ./gradlew testCppSandboxProject
 
   buildCsharp:
     runs-on: ubuntu-latest
@@ -164,3 +168,5 @@ jobs:
       # Build C# Programs
       - name: Build C# Sandbox
         run: sh ./gradlew buildCsharpSandboxProject
+      - name: Test C# Sandbox
+        run: sh ./gradlew testCsharpSandboxProject

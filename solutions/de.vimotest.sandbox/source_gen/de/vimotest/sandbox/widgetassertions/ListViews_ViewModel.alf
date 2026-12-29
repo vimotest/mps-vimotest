@@ -124,6 +124,40 @@ public class ListViews_ViewModel {
 
   }
   
+  private MyRadioButtonsListRows : ListViews_ViewModelMyRadioButtonsRow [ * ]  ;
+  
+  public getMyRadioButtonsListRows (  ) : ListViews_ViewModelMyRadioButtonsRow [ * ]  {
+    return this.MyRadioButtonsListRows;
+
+  }
+  
+  private MyRadioButtonsListSelectedRow : String  ;
+  
+  public getMyRadioButtonsListSelectedRow (  ) : String  {
+    return this.MyRadioButtonsListSelectedRow;
+
+  }
+  
+  private MyRadioButtonGroupsListRows : ListViews_ViewModelMyRadioButtonGroupsRow [ * ]  ;
+  
+  public getMyRadioButtonGroupsListRows (  ) : ListViews_ViewModelMyRadioButtonGroupsRow [ * ]  {
+    return this.MyRadioButtonGroupsListRows;
+
+  }
+  
+  private MyRadioButtonGroupsListSelectedRow : String  ;
+  
+  public getMyRadioButtonGroupsListSelectedRow (  ) : String  {
+    return this.MyRadioButtonGroupsListSelectedRow;
+
+  }
+  
   public buttonsButtonClicked (   in rowIndex: Integer  ) {    
+  }
+  
+  public myRadioButtonsListRowSelected (   in rowHandle: String  ) {    
+  }
+  
+  public myRadioButtonGroupsListRowSelected (   in rowHandle: String  ) {    
   }
 }

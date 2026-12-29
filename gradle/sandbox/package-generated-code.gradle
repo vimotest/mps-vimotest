@@ -18,6 +18,8 @@ task packageGeneratedCode {
     }
 }
 
+// The scripts are copied last on purpose: their hand-written files replace the generated files with the
+// same path, e.g. the TestEnvironmentImpl stubs of the tests listed in make-project-sandbox.gradle
 private def copyGeneratedCode(String sourcesArtifact, String targetDirName) {
     def targetDir = "$ext.codeGenTargetDir/$targetDirName"
 

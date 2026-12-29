@@ -74,6 +74,26 @@ public class ListViews_ViewModel {
   public List<ListViews_ViewModelMyButtonsRow> getMyButtonsListRows() {
     return this.MyButtonsListRows;
   }
+  private List<ListViews_ViewModelMyRadioButtonsRow> MyRadioButtonsListRows = new LinkedList<>();
+  public List<ListViews_ViewModelMyRadioButtonsRow> getMyRadioButtonsListRows() {
+    return this.MyRadioButtonsListRows;
+  }
+  private String MyRadioButtonsListSelectedRow;
+  public String getMyRadioButtonsListSelectedRow() {
+    return this.MyRadioButtonsListSelectedRow;
+  }
+  private List<ListViews_ViewModelMyRadioButtonGroupsRow> MyRadioButtonGroupsListRows = new LinkedList<>();
+  public List<ListViews_ViewModelMyRadioButtonGroupsRow> getMyRadioButtonGroupsListRows() {
+    return this.MyRadioButtonGroupsListRows;
+  }
+  private String MyRadioButtonGroupsListSelectedRow;
+  public String getMyRadioButtonGroupsListSelectedRow() {
+    return this.MyRadioButtonGroupsListSelectedRow;
+  }
   public void buttonsButtonClicked(Integer rowIndex) {
+  }
+  public void myRadioButtonsListRowSelected(String rowHandle) {
+  }
+  public void myRadioButtonGroupsListRowSelected(String rowHandle) {
   }
 }

@@ -7,6 +7,8 @@ set(GENERATED_SOURCES
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyStringRowHandlesRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyListWithMultiRowSelectionRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyButtonsRow.cpp
+  ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyRadioButtonsRow.cpp
+  ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyRadioButtonGroupsRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyListViewElementsRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyStringRowHandleListViewElementsRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyIndexBasedMultiSelectRowListViewElementsRow.cpp
@@ -69,6 +71,8 @@ set(GENERATED_HEADERS
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyStringRowHandlesRow.h
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyListWithMultiRowSelectionRow.h
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyButtonsRow.h
+  ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyRadioButtonsRow.h
+  ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyRadioButtonGroupsRow.h
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyListViewElementsRow.h
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyStringRowHandleListViewElementsRow.h
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyIndexBasedMultiSelectRowListViewElementsRow.h
@@ -136,6 +140,7 @@ set(GENERATED_HEADERS
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ComboBoxes_ViewModelMyOptionsWithDisplayValueEntry.h
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ComboBoxes_ViewModelMyOptionsWithFixedChoicesAndDisplayValueEntry.h
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/MyAdditions.h
+  ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelOptionOption.h
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectEntryCommand_ViewModelMyOptionsOption.h
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/RadioButton_ViewModelOptionsOption.h
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ComboBoxes_ViewModelMyOptionsWithFixedChoicesOption.h
@@ -150,6 +155,7 @@ set(GENERATED_HEADERS
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/convertMyOptionsWithFixedChoicesToString.hpp
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/convertMyOptionsWithFixedChoicesAndDisplayValueToString.hpp
   ${CMAKE_CURRENT_LIST_DIR}/commands/convertMyOptionsWithFixedChoicesToString.hpp
+  ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/convertOptionToString.hpp
   ${CMAKE_CURRENT_LIST_DIR}/commands/convertMyOptionsToString.hpp
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/convertOptionsToString.hpp
 )

@@ -15,3 +15,16 @@ task buildCsharpSandboxProject(type: Exec) {
     commandLine 'dotnet', 'build', 'Sandbox.sln'
     workingDir sandboxCsharpProjectDir
 }
+
+task testCsharpSandboxProject {
+    group 'vimotest-sandbox'
+    description 'Run the generated C# tests selected in sandboxTests'
+    dependsOn buildCsharpSandboxProject
+
+    doLast {
+        runSandboxTests('C#') { test ->
+            ['dotnet', 'test', "$sandboxCsharpProjectDir/Sandbox.sln", '--no-build', '--logger', 'console;verbosity=normal',
+             '--filter', "FullyQualifiedName~${test.replace('*', '')}", '--', 'RunConfiguration.TreatNoTestsAsError=true']
+        }
+    }
+}

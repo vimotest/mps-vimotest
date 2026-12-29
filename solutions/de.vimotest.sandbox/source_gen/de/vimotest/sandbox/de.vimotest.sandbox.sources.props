@@ -6,6 +6,7 @@
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ConvertMyOptionsWithFixedChoicesToString.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ConvertMyOptionsWithFixedChoicesAndDisplayValueToString.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/ConvertMyOptionsWithFixedChoicesToString.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ConvertOptionToString.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/ConvertMyOptionsToString.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ConvertOptionsToString.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyListOfLabelRow.cs" />
@@ -14,6 +15,8 @@
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyStringRowHandlesRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyListWithMultiRowSelectionRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyButtonsRow.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyRadioButtonsRow.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyRadioButtonGroupsRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/SelectRowCommand_ViewModelMyListViewElementsRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/SelectRowCommand_ViewModelMyStringRowHandleListViewElementsRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/SelectRowCommand_ViewModelMyIndexBasedMultiSelectRowListViewElementsRow.cs" />
@@ -81,6 +84,7 @@
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ComboBoxes_ViewModelMyOptionsWithDisplayValueEntry.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ComboBoxes_ViewModelMyOptionsWithFixedChoicesAndDisplayValueEntry.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/MyAdditions.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelOptionOption.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/SelectEntryCommand_ViewModelMyOptionsOption.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/RadioButton_ViewModelOptionsOption.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ComboBoxes_ViewModelMyOptionsWithFixedChoicesOption.cs" />

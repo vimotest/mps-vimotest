@@ -1,0 +1,13 @@
+namespace widgetassertions ;
+
+
+
+activity convertOptionToString ( in symbol: ListViews_ViewModelOptionOption  ) : String  {
+  if ( symbol == ListViews_ViewModelOptionOption:: Option ) {
+    return "Option";
+
+  } 
+
+  return "?";
+
+}

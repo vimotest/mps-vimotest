@@ -8,6 +8,8 @@
 #include "ListViews_ViewModelMyStringRowHandlesRow.h"
 #include "ListViews_ViewModelMyListWithMultiRowSelectionRow.h"
 #include "ListViews_ViewModelMyButtonsRow.h"
+#include "ListViews_ViewModelMyRadioButtonsRow.h"
+#include "ListViews_ViewModelMyRadioButtonGroupsRow.h"
 #include <string>
 
 namespace widgetassertions
@@ -32,7 +34,13 @@ namespace widgetassertions
     virtual std::vector<std::shared_ptr<ListViews_ViewModelMyListWithMultiRowSelectionRow>> getMyListWithMultiRowSelectionListRows();
     virtual std::vector<int> getMyListWithMultiRowSelectionListSelectedRows();
     virtual std::vector<std::shared_ptr<ListViews_ViewModelMyButtonsRow>> getMyButtonsListRows();
+    virtual std::vector<std::shared_ptr<ListViews_ViewModelMyRadioButtonsRow>> getMyRadioButtonsListRows();
+    virtual std::string getMyRadioButtonsListSelectedRow();
+    virtual std::vector<std::shared_ptr<ListViews_ViewModelMyRadioButtonGroupsRow>> getMyRadioButtonGroupsListRows();
+    virtual std::string getMyRadioButtonGroupsListSelectedRow();
     virtual void buttonsButtonClicked(int rowIndex);
+    virtual void myRadioButtonsListRowSelected(std::string rowHandle);
+    virtual void myRadioButtonGroupsListRowSelected(std::string rowHandle);
   private:
     bool isMyListOfLabelListVisible;
     bool isMyListOfLabelListEnabled;
@@ -51,5 +59,9 @@ namespace widgetassertions
     std::vector<std::shared_ptr<ListViews_ViewModelMyListWithMultiRowSelectionRow>> MyListWithMultiRowSelectionListRows;
     std::vector<int> MyListWithMultiRowSelectionListSelectedRows;
     std::vector<std::shared_ptr<ListViews_ViewModelMyButtonsRow>> MyButtonsListRows;
+    std::vector<std::shared_ptr<ListViews_ViewModelMyRadioButtonsRow>> MyRadioButtonsListRows;
+    std::string MyRadioButtonsListSelectedRow;
+    std::vector<std::shared_ptr<ListViews_ViewModelMyRadioButtonGroupsRow>> MyRadioButtonGroupsListRows;
+    std::string MyRadioButtonGroupsListSelectedRow;
   };
 }

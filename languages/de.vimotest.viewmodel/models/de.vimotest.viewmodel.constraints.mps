@@ -500,12 +500,24 @@
           <property role="TyiWK" value="true" />
           <node concept="3clFbS" id="q9OOkGQj3U" role="3clFbx">
             <node concept="3cpWs6" id="q9OOkGQn8P" role="3cqZAp">
-              <node concept="3fqX7Q" id="30uXY1Shp0$" role="3cqZAk">
-                <node concept="2OqwBi" id="30uXY1Shp0A" role="3fr31v">
-                  <node concept="2DD5aU" id="30uXY1Shp0B" role="2Oq$k0" />
-                  <node concept="2Zo12i" id="30uXY1Shp0C" role="2OqNvi">
-                    <node concept="chp4Y" id="30uXY1Shp0D" role="2Zo12j">
-                      <ref role="cht4Q" to="at53:30uXY1Sh9ET" resolve="IRowBasedViewWidget" />
+              <node concept="1Wc70l" id="6iSZp$5hlh8" role="3cqZAk">
+                <node concept="3fqX7Q" id="6iSZp$5hlh9" role="3uHU7B">
+                  <node concept="2OqwBi" id="6iSZp$5hlha" role="3fr31v">
+                    <node concept="2DD5aU" id="6iSZp$5hlhb" role="2Oq$k0" />
+                    <node concept="2Zo12i" id="6iSZp$5hlhc" role="2OqNvi">
+                      <node concept="chp4Y" id="6iSZp$5hlhd" role="2Zo12j">
+                        <ref role="cht4Q" to="at53:30uXY1Sh9ET" resolve="IRowBasedViewWidget" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3fqX7Q" id="6iSZp$5hlhe" role="3uHU7w">
+                  <node concept="2OqwBi" id="6iSZp$5hlhf" role="3fr31v">
+                    <node concept="2DD5aU" id="6iSZp$5hlhg" role="2Oq$k0" />
+                    <node concept="2Zo12i" id="6iSZp$5hlhh" role="2OqNvi">
+                      <node concept="chp4Y" id="6iSZp$5hlhi" role="2Zo12j">
+                        <ref role="cht4Q" to="at53:q9OOkGw2yi" resolve="TableColumnWidget" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -1203,6 +1215,51 @@
         </node>
         <node concept="3clFbF" id="f0fgygtisZ" role="3cqZAp">
           <node concept="3clFbT" id="f0fgygtit0" role="3clFbG">
+            <property role="3clFbU" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="9SLcT" id="3ORLxZ6WeFr" role="9SGkU">
+      <node concept="3clFbS" id="3ORLxZ6WeFs" role="2VODD2">
+        <node concept="3clFbJ" id="3ORLxZ6WeFt" role="3cqZAp">
+          <property role="TyiWK" value="true" />
+          <node concept="17R0WA" id="3ORLxZ6WeFu" role="3clFbw">
+            <node concept="2DA6wF" id="3ORLxZ6WeFv" role="3uHU7B" />
+            <node concept="359W_D" id="3ORLxZ6WeFw" role="3uHU7w">
+              <ref role="359W_E" to="at53:q9OOkGw2yi" resolve="TableColumnWidget" />
+              <ref role="359W_F" to="at53:q9OOkGQqmU" resolve="widgetType" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="3ORLxZ6WeFx" role="3clFbx">
+            <node concept="3cpWs6" id="3ORLxZ6WeFy" role="3cqZAp">
+              <node concept="1Wc70l" id="6iSZp$5hlQy" role="3cqZAk">
+                <node concept="3fqX7Q" id="6iSZp$5hlQz" role="3uHU7B">
+                  <node concept="2OqwBi" id="6iSZp$5hlQ$" role="3fr31v">
+                    <node concept="2DD5aU" id="6iSZp$5hlQ_" role="2Oq$k0" />
+                    <node concept="2Zo12i" id="6iSZp$5hlQA" role="2OqNvi">
+                      <node concept="chp4Y" id="6iSZp$5hlQB" role="2Zo12j">
+                        <ref role="cht4Q" to="at53:30uXY1Sh9ET" resolve="IRowBasedViewWidget" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3fqX7Q" id="6iSZp$5hlQC" role="3uHU7w">
+                  <node concept="2OqwBi" id="6iSZp$5hlQD" role="3fr31v">
+                    <node concept="2DD5aU" id="6iSZp$5hlQE" role="2Oq$k0" />
+                    <node concept="2Zo12i" id="6iSZp$5hlQF" role="2OqNvi">
+                      <node concept="chp4Y" id="6iSZp$5hlQG" role="2Zo12j">
+                        <ref role="cht4Q" to="at53:q9OOkGw2yi" resolve="TableColumnWidget" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3ORLxZ6WeFC" role="3cqZAp">
+          <node concept="3clFbT" id="3ORLxZ6WeFD" role="3clFbG">
             <property role="3clFbU" value="true" />
           </node>
         </node>
@@ -1942,11 +1999,31 @@
     <node concept="9S07l" id="3Zy2c1FEIY5" role="9Vyp8">
       <node concept="3clFbS" id="3Zy2c1FEIY6" role="2VODD2">
         <node concept="3clFbF" id="3Zy2c1FELij" role="3cqZAp">
-          <node concept="2OqwBi" id="3Zy2c1FELxy" role="3clFbG">
-            <node concept="nLn13" id="3Zy2c1FELii" role="2Oq$k0" />
-            <node concept="1mIQ4w" id="3Zy2c1FELDx" role="2OqNvi">
-              <node concept="chp4Y" id="3Zy2c1FELG1" role="cj9EA">
-                <ref role="cht4Q" to="at53:12kpBrp1H3U" resolve="RadioButtonGroupWidget" />
+          <node concept="22lmx$" id="6iSZp$5MM4g" role="3clFbG">
+            <node concept="22lmx$" id="6iSZp$5MM4h" role="3uHU7B">
+              <node concept="2OqwBi" id="6iSZp$5MM4i" role="3uHU7B">
+                <node concept="nLn13" id="6iSZp$5MM4j" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="6iSZp$5MM4k" role="2OqNvi">
+                  <node concept="chp4Y" id="6iSZp$5MM4l" role="cj9EA">
+                    <ref role="cht4Q" to="at53:12kpBrp1H3U" resolve="RadioButtonGroupWidget" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="6iSZp$5MM4m" role="3uHU7w">
+                <node concept="nLn13" id="6iSZp$5MM4n" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="6iSZp$5MM4o" role="2OqNvi">
+                  <node concept="chp4Y" id="6iSZp$5MM4p" role="cj9EA">
+                    <ref role="cht4Q" to="at53:7uPLQmTOoE" resolve="ColumnDefinition" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="6iSZp$5MM4q" role="3uHU7w">
+              <node concept="nLn13" id="6iSZp$5MM4r" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="6iSZp$5MM4s" role="2OqNvi">
+                <node concept="chp4Y" id="6iSZp$5MM4t" role="cj9EA">
+                  <ref role="cht4Q" to="at53:q9OOkGw2yi" resolve="TableColumnWidget" />
+                </node>
               </node>
             </node>
           </node>

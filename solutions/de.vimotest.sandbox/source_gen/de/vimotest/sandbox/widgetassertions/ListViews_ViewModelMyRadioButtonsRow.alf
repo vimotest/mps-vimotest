@@ -1,0 +1,28 @@
+namespace widgetassertions ;
+
+
+
+
+public class ListViews_ViewModelMyRadioButtonsRow {
+  
+  private isOptionRadioButtonEnabled : Boolean  ;
+  
+  public getIsOptionRadioButtonEnabled (  ) : Boolean  {
+    return this.isOptionRadioButtonEnabled;
+
+  }
+  
+  private OptionRadioButtonText : String  ;
+  
+  public getOptionRadioButtonText (  ) : String  {
+    return this.OptionRadioButtonText;
+
+  }
+  
+  private RowHandle : String  ;
+  
+  public getRowHandle (  ) : String  {
+    return this.RowHandle;
+
+  }
+}

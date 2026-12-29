@@ -1,6 +1,7 @@
 def sandboxCppProjectDir = "$project.sandboxCodeGenDir/sandbox/cpp"
 
 def cmakePath = System.getenv('CMAKE_PATH') ?: 'cmake'
+def ctestPath = System.getenv('CTEST_PATH') ?: 'ctest'
 
 task configureCppSandboxProject(type: Exec) {
     group 'vimotest-sandbox'
@@ -17,4 +18,17 @@ task buildCppSandboxProject(type: Exec) {
 
     commandLine cmakePath, "--build", "$sandboxCppProjectDir/build"
     workingDir sandboxCppProjectDir
+}
+
+task testCppSandboxProject {
+    group 'vimotest-sandbox'
+    description 'Run the generated C++ tests selected in sandboxTests'
+    dependsOn buildCppSandboxProject
+
+    doLast {
+        runSandboxTests('C++') { test ->
+            def testRegex = "^${test.replace('.', '\\.').replace('*', '.*')}\$"
+            [ctestPath, '--test-dir', "$sandboxCppProjectDir/build", '-C', 'Debug', '-R', testRegex, '--output-on-failure', '--no-tests=error']
+        }
+    }
 }

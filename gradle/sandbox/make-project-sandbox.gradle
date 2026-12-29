@@ -1,5 +1,36 @@
 ext {
     sandboxCodeGenDir = "$projectDir/build/code-gen".replace('\\', '/')
+
+    // The generated tests that are executed in every language, written as <suite>.<scenario>.
+    // They have hand-written logic in solutions/de.vimotest.sandbox/scripts. All other generated tests
+    // are only compiled, because their generated TestEnvironmentImpl is a stub that returns no ViewModel.
+    sandboxTests = [
+        'LoginViewModelTests.*',
+        'ViewModelDependency_ViewModelTests.*',
+        // The other scenarios expect at least 3 calls for the same setup and therefore contradict these two
+        'VerifyDependencyCallViewModelTests.Verify_dependency_call_any_*',
+        'VerifyDependencyCallViewModelTests.Verify_dependency_call_1_times_*',
+        // Primitive_Optional_Boolean_Asserts expects one field to be false, true and null at the same time
+        'LowLevelFields_ViewTests.Primitive_Field_Asserts_*',
+        'LowLevelFields_ViewTests.Primitive_List_Field_Asserts_*',
+        'LowLevelFields_ViewTests.Record_Field_Asserts_*',
+        'LowLevelFields_ViewTests.Rowbased_Primitive_Fields_*',
+    ]
+
+    // Runs every entry on its own, so that an entry that matches no test cannot go unnoticed
+    runSandboxTests = { String language, Closure<List<String>> commandForTest ->
+        def failedTests = sandboxTests.findAll { test ->
+            println "=== $language: $test ==="
+            project.exec {
+                commandLine commandForTest(test)
+                workingDir projectDir
+                ignoreExitValue true
+            }.exitValue != 0
+        }
+        if (failedTests) {
+            throw new GradleException("$language sandbox tests failed or were not found:\n  ${failedTests.join('\n  ')}")
+        }
+    }
 }
 apply from: 'gradle/sandbox/make-project-sandbox-java.gradle'
 apply from: 'gradle/sandbox/make-project-sandbox-cpp.gradle'

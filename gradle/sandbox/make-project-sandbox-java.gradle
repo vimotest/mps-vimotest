@@ -1,12 +1,24 @@
 import org.apache.tools.ant.taskdefs.condition.Os
 
 def sandboxJavaProjectDir = "$project.sandboxCodeGenDir/sandbox/java"
-def gradleCommand = Os.isFamily(Os.FAMILY_WINDOWS) ? 'gradlew.bat' : './gradlew'
+def gradleCommand = Os.isFamily(Os.FAMILY_WINDOWS) ? "$projectDir/gradlew.bat" : './gradlew'
 
 task buildJavaSandboxProject(type: Exec) {
     group 'vimotest-sandbox'
     description 'Build Java Sandbox Program'
 
-    commandLine gradleCommand, '-p', sandboxJavaProjectDir, 'assemble'
+    commandLine gradleCommand, '-p', sandboxJavaProjectDir, 'assemble', 'testClasses'
     workingDir projectDir
+}
+
+task testJavaSandboxProject {
+    group 'vimotest-sandbox'
+    description 'Run the generated Java tests selected in sandboxTests'
+    dependsOn buildJavaSandboxProject
+
+    doLast {
+        runSandboxTests('Java') { test ->
+            [gradleCommand, '-p', sandboxJavaProjectDir, 'test', '--tests', test.replace('.', '_Test.test_')]
+        }
+    }
 }

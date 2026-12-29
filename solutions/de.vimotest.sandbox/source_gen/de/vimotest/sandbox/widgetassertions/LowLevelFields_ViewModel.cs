@@ -33,7 +33,7 @@ namespace widgetassertions
 
         public virtual bool? getMyOptBool()
         {
-            return this.MyOptBool == true;
+            return this.MyOptBool;
         }
 
         private System.Collections.Generic.List<string> MyStrings = new System.Collections.Generic.List<string>();

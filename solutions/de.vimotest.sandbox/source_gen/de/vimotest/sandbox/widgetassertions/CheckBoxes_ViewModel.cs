@@ -44,7 +44,7 @@ namespace widgetassertions
 
         public virtual bool? getIsMyFlagTriStateCheckBoxChecked()
         {
-            return this.isMyFlagTriStateCheckBoxChecked == true;
+            return this.isMyFlagTriStateCheckBoxChecked;
         }
     }
 }

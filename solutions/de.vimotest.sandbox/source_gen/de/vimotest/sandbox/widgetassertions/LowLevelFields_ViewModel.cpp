@@ -24,7 +24,7 @@ namespace widgetassertions
   }
   std::optional<bool> LowLevelFields_ViewModel::getMyOptBool()
   {
-    return this->MyOptBool.value() == true;
+    return this->MyOptBool;
   }
   std::vector<std::string> LowLevelFields_ViewModel::getMyStrings()
   {

@@ -85,17 +85,32 @@ public class ListViews_ViewTest
 
     /*
 
-    Scenario: List of Radio Buttons (options known at runtime)
+    Scenario: List of Radio Buttons
       given:
        when: select row OPTION_B in MyRadioButtons
        then: MyRadioButtons has 3 rows and selected row handle OPTION_B
    */
     [Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod]
-    public void List_of_Radio_Buttons_options_known_at_runtime_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B()
+    public void List_of_Radio_Buttons_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B()
     {
         this.BuildSut();
         this.when_select_row_OPTION_B_in_MyRadioButtons();
         this.then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B();
+    }
+
+    /*
+
+    Scenario: List of Radio Button Groups
+      given:
+       when: select row OPTION_B in MyRadioButtonGroups
+       then: MyRadioButtonGroups has 3 rows and selected row handle OPTION_B
+   */
+    [Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod]
+    public void List_of_Radio_Button_Groups_given_when_select_row_OPTION_B_in_MyRadioButtonGroups_then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B()
+    {
+        this.BuildSut();
+        this.when_select_row_OPTION_B_in_MyRadioButtonGroups();
+        this.then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B();
     }
 
     protected virtual void BuildSut()
@@ -112,6 +127,11 @@ public class ListViews_ViewTest
     public virtual void when_select_row_OPTION_B_in_MyRadioButtons()
     {
         this.sut.myRadioButtonsListRowSelected("OPTION_B");
+    }
+
+    public virtual void when_select_row_OPTION_B_in_MyRadioButtonGroups()
+    {
+        this.sut.myRadioButtonGroupsListRowSelected("OPTION_B");
     }
 
     // Then Helper Definitions
@@ -315,20 +335,48 @@ public class ListViews_ViewTest
         {
             var row0 = actualRows[0];
             Assert.AreEqual("OPTION_A", row0.getRowHandle(), "Expected that list view MyRadioButtons row at index 0 has rowhandle <OPTION_A>, but was <" + row0.getRowHandle() + ">");
-            Assert.IsTrue(row0.getIsOptionRadioButtonGroupEnabled(), "Expected radio button group Option is enabled, but it was disabled");
+            Assert.AreEqual("Option A", row0.getOptionRadioButtonText(), "Expected that radio button Option has text <" + "Option A" + ">, but was <" + row0.getOptionRadioButtonText() + ">");
+            Assert.IsTrue(row0.getIsOptionRadioButtonEnabled(), "Expected radio button Option is enabled, but it was disabled");
         }
 
         {
             var row1 = actualRows[1];
             Assert.AreEqual("OPTION_B", row1.getRowHandle(), "Expected that list view MyRadioButtons row at index 1 has rowhandle <OPTION_B>, but was <" + row1.getRowHandle() + ">");
-            Assert.AreEqual(widgetassertions.ListViews_ViewModelOptionOption.Option, row1.getOptionRadioButtonGroupSelectedEntry(), "Expected that radio button group Option has selected option <" + "Option" + ">, but was <" + ConvertOptionToString.Execute(row1.getOptionRadioButtonGroupSelectedEntry()) + ">");
+            Assert.AreEqual("Option B", row1.getOptionRadioButtonText(), "Expected that radio button Option has text <" + "Option B" + ">, but was <" + row1.getOptionRadioButtonText() + ">");
+            Assert.IsTrue(row1.getIsOptionRadioButtonEnabled(), "Expected radio button Option is enabled, but it was disabled");
         }
 
         {
             var row2 = actualRows[2];
             Assert.AreEqual("OPTION_C", row2.getRowHandle(), "Expected that list view MyRadioButtons row at index 2 has rowhandle <OPTION_C>, but was <" + row2.getRowHandle() + ">");
-            Assert.IsTrue(row2.getIsOptionRadioButtonGroupEnabled(), "Expected radio button group Option is enabled, but it was disabled");
+            Assert.AreEqual("Option C", row2.getOptionRadioButtonText(), "Expected that radio button Option has text <" + "Option C" + ">, but was <" + row2.getOptionRadioButtonText() + ">");
+            Assert.IsFalse(row2.getIsOptionRadioButtonEnabled(), "Expected radio button Option is disabled, but it was enabled");
         }
         Assert.AreEqual("OPTION_B", this.sut.getMyRadioButtonsListSelectedRow(), "Expected that list view MyRadioButtons has selected row with row handle <" + "OPTION_B" + ">, but was <" + this.sut.getMyRadioButtonsListSelectedRow() + ">");
+    }
+
+    public virtual void then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B()
+    {
+        var actualRows = this.sut.getMyRadioButtonGroupsListRows();
+        Assert.AreEqual(3, actualRows.Count, "Expected that list view MyRadioButtonGroups has 3 rows, but has " + Convert.ToString(actualRows.Count));
+
+        {
+            var row0 = actualRows[0];
+            Assert.AreEqual("OPTION_A", row0.getRowHandle(), "Expected that list view MyRadioButtonGroups row at index 0 has rowhandle <OPTION_A>, but was <" + row0.getRowHandle() + ">");
+            Assert.IsTrue(row0.getIsOptionRadioButtonGroupEnabled(), "Expected radio button group Option is enabled, but it was disabled");
+        }
+
+        {
+            var row1 = actualRows[1];
+            Assert.AreEqual("OPTION_B", row1.getRowHandle(), "Expected that list view MyRadioButtonGroups row at index 1 has rowhandle <OPTION_B>, but was <" + row1.getRowHandle() + ">");
+            Assert.AreEqual(widgetassertions.ListViews_ViewModelOptionOption.Option, row1.getOptionRadioButtonGroupSelectedEntry(), "Expected that radio button group Option has selected option <" + "Option" + ">, but was <" + ConvertOptionToString.Execute(row1.getOptionRadioButtonGroupSelectedEntry()) + ">");
+        }
+
+        {
+            var row2 = actualRows[2];
+            Assert.AreEqual("OPTION_C", row2.getRowHandle(), "Expected that list view MyRadioButtonGroups row at index 2 has rowhandle <OPTION_C>, but was <" + row2.getRowHandle() + ">");
+            Assert.IsTrue(row2.getIsOptionRadioButtonGroupEnabled(), "Expected radio button group Option is enabled, but it was disabled");
+        }
+        Assert.AreEqual("OPTION_B", this.sut.getMyRadioButtonGroupsListSelectedRow(), "Expected that list view MyRadioButtonGroups has selected row with row handle <" + "OPTION_B" + ">, but was <" + this.sut.getMyRadioButtonGroupsListSelectedRow() + ">");
     }
 }

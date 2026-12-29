@@ -516,7 +516,7 @@
                     <node concept="2DD5aU" id="6iSZp$5hlhg" role="2Oq$k0" />
                     <node concept="2Zo12i" id="6iSZp$5hlhh" role="2OqNvi">
                       <node concept="chp4Y" id="6iSZp$5hlhi" role="2Zo12j">
-                        <ref role="cht4Q" to="at53:5Pt$ekwduj6" resolve="SubComponentViewWidget" />
+                        <ref role="cht4Q" to="at53:q9OOkGw2yi" resolve="TableColumnWidget" />
                       </node>
                     </node>
                   </node>
@@ -1249,7 +1249,7 @@
                     <node concept="2DD5aU" id="6iSZp$5hlQE" role="2Oq$k0" />
                     <node concept="2Zo12i" id="6iSZp$5hlQF" role="2OqNvi">
                       <node concept="chp4Y" id="6iSZp$5hlQG" role="2Zo12j">
-                        <ref role="cht4Q" to="at53:5Pt$ekwduj6" resolve="SubComponentViewWidget" />
+                        <ref role="cht4Q" to="at53:q9OOkGw2yi" resolve="TableColumnWidget" />
                       </node>
                     </node>
                   </node>
@@ -1999,11 +1999,31 @@
     <node concept="9S07l" id="3Zy2c1FEIY5" role="9Vyp8">
       <node concept="3clFbS" id="3Zy2c1FEIY6" role="2VODD2">
         <node concept="3clFbF" id="3Zy2c1FELij" role="3cqZAp">
-          <node concept="2OqwBi" id="3Zy2c1FELxy" role="3clFbG">
-            <node concept="nLn13" id="3Zy2c1FELii" role="2Oq$k0" />
-            <node concept="1mIQ4w" id="3Zy2c1FELDx" role="2OqNvi">
-              <node concept="chp4Y" id="3Zy2c1FELG1" role="cj9EA">
-                <ref role="cht4Q" to="at53:12kpBrp1H3U" resolve="RadioButtonGroupWidget" />
+          <node concept="22lmx$" id="6iSZp$5MM4g" role="3clFbG">
+            <node concept="22lmx$" id="6iSZp$5MM4h" role="3uHU7B">
+              <node concept="2OqwBi" id="6iSZp$5MM4i" role="3uHU7B">
+                <node concept="nLn13" id="6iSZp$5MM4j" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="6iSZp$5MM4k" role="2OqNvi">
+                  <node concept="chp4Y" id="6iSZp$5MM4l" role="cj9EA">
+                    <ref role="cht4Q" to="at53:12kpBrp1H3U" resolve="RadioButtonGroupWidget" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="6iSZp$5MM4m" role="3uHU7w">
+                <node concept="nLn13" id="6iSZp$5MM4n" role="2Oq$k0" />
+                <node concept="1mIQ4w" id="6iSZp$5MM4o" role="2OqNvi">
+                  <node concept="chp4Y" id="6iSZp$5MM4p" role="cj9EA">
+                    <ref role="cht4Q" to="at53:7uPLQmTOoE" resolve="ColumnDefinition" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="6iSZp$5MM4q" role="3uHU7w">
+              <node concept="nLn13" id="6iSZp$5MM4r" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="6iSZp$5MM4s" role="2OqNvi">
+                <node concept="chp4Y" id="6iSZp$5MM4t" role="cj9EA">
+                  <ref role="cht4Q" to="at53:q9OOkGw2yi" resolve="TableColumnWidget" />
+                </node>
               </node>
             </node>
           </node>

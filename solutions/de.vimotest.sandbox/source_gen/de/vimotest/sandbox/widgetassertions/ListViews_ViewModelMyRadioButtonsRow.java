@@ -4,13 +4,13 @@ package de.vimotest.sandbox.widgetassertions;
 
 
 public class ListViews_ViewModelMyRadioButtonsRow {
-  private ListViews_ViewModelOptionOption OptionRadioButtonGroupSelectedEntry;
-  public ListViews_ViewModelOptionOption getOptionRadioButtonGroupSelectedEntry() {
-    return this.OptionRadioButtonGroupSelectedEntry;
+  private Boolean isOptionRadioButtonEnabled;
+  public Boolean getIsOptionRadioButtonEnabled() {
+    return this.isOptionRadioButtonEnabled;
   }
-  private Boolean isOptionRadioButtonGroupEnabled;
-  public Boolean getIsOptionRadioButtonGroupEnabled() {
-    return this.isOptionRadioButtonGroupEnabled;
+  private String OptionRadioButtonText;
+  public String getOptionRadioButtonText() {
+    return this.OptionRadioButtonText;
   }
   private String RowHandle;
   public String getRowHandle() {

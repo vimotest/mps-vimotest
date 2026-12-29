@@ -138,9 +138,26 @@ public class ListViews_ViewModel {
 
   }
   
+  private MyRadioButtonGroupsListRows : ListViews_ViewModelMyRadioButtonGroupsRow [ * ]  ;
+  
+  public getMyRadioButtonGroupsListRows (  ) : ListViews_ViewModelMyRadioButtonGroupsRow [ * ]  {
+    return this.MyRadioButtonGroupsListRows;
+
+  }
+  
+  private MyRadioButtonGroupsListSelectedRow : String  ;
+  
+  public getMyRadioButtonGroupsListSelectedRow (  ) : String  {
+    return this.MyRadioButtonGroupsListSelectedRow;
+
+  }
+  
   public buttonsButtonClicked (   in rowIndex: Integer  ) {    
   }
   
   public myRadioButtonsListRowSelected (   in rowHandle: String  ) {    
+  }
+  
+  public myRadioButtonGroupsListRowSelected (   in rowHandle: String  ) {    
   }
 }

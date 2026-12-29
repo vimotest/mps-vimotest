@@ -16,6 +16,7 @@
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyListWithMultiRowSelectionRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyButtonsRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyRadioButtonsRow.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)widgetassertions/ListViews_ViewModelMyRadioButtonGroupsRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/SelectRowCommand_ViewModelMyListViewElementsRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/SelectRowCommand_ViewModelMyStringRowHandleListViewElementsRow.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)commands/SelectRowCommand_ViewModelMyIndexBasedMultiSelectRowListViewElementsRow.cs" />

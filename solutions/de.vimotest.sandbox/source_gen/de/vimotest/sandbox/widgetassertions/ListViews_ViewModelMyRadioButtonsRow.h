@@ -1,6 +1,5 @@
 #pragma once
 
-#include "ListViews_ViewModelOptionOption.h"
 #include <string>
 
 namespace widgetassertions
@@ -8,12 +7,12 @@ namespace widgetassertions
   class ListViews_ViewModelMyRadioButtonsRow
   {
   public:
-    virtual ListViews_ViewModelOptionOption getOptionRadioButtonGroupSelectedEntry();
-    virtual bool getIsOptionRadioButtonGroupEnabled();
+    virtual bool getIsOptionRadioButtonEnabled();
+    virtual std::string getOptionRadioButtonText();
     virtual std::string getRowHandle();
   private:
-    ListViews_ViewModelOptionOption OptionRadioButtonGroupSelectedEntry;
-    bool isOptionRadioButtonGroupEnabled;
+    bool isOptionRadioButtonEnabled;
+    std::string OptionRadioButtonText;
     std::string RowHandle;
   };
 }

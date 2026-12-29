@@ -1,16 +1,15 @@
 #include "ListViews_ViewModelMyRadioButtonsRow.h"
-#include "ListViews_ViewModelOptionOption.h"
 #include <string>
 
 namespace widgetassertions
 {
-  ListViews_ViewModelOptionOption ListViews_ViewModelMyRadioButtonsRow::getOptionRadioButtonGroupSelectedEntry()
+  bool ListViews_ViewModelMyRadioButtonsRow::getIsOptionRadioButtonEnabled()
   {
-    return this->OptionRadioButtonGroupSelectedEntry;
+    return this->isOptionRadioButtonEnabled;
   }
-  bool ListViews_ViewModelMyRadioButtonsRow::getIsOptionRadioButtonGroupEnabled()
+  std::string ListViews_ViewModelMyRadioButtonsRow::getOptionRadioButtonText()
   {
-    return this->isOptionRadioButtonGroupEnabled;
+    return this->OptionRadioButtonText;
   }
   std::string ListViews_ViewModelMyRadioButtonsRow::getRowHandle()
   {

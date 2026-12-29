@@ -5,17 +5,17 @@ namespace widgetassertions ;
 
 public class ListViews_ViewModelMyRadioButtonsRow {
   
-  private OptionRadioButtonGroupSelectedEntry : ListViews_ViewModelOptionOption  ;
+  private isOptionRadioButtonEnabled : Boolean  ;
   
-  public getOptionRadioButtonGroupSelectedEntry (  ) : ListViews_ViewModelOptionOption  {
-    return this.OptionRadioButtonGroupSelectedEntry;
+  public getIsOptionRadioButtonEnabled (  ) : Boolean  {
+    return this.isOptionRadioButtonEnabled;
 
   }
   
-  private isOptionRadioButtonGroupEnabled : Boolean  ;
+  private OptionRadioButtonText : String  ;
   
-  public getIsOptionRadioButtonGroupEnabled (  ) : Boolean  {
-    return this.isOptionRadioButtonGroupEnabled;
+  public getOptionRadioButtonText (  ) : String  {
+    return this.OptionRadioButtonText;
 
   }
   

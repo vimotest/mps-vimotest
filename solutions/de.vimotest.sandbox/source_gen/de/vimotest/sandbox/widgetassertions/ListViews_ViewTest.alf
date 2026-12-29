@@ -79,17 +79,31 @@ class ListViews_ViewTest {
 
   }
   /** 
-  Scenario: List of Radio Buttons (options known at runtime)
+  Scenario: List of Radio Buttons
     given: 
      when: select row OPTION_B in MyRadioButtons
      then: MyRadioButtons has 3 rows and selected row handle OPTION_B */
 
-  public List_of_Radio_Buttons_options_known_at_runtime_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B (  ) {
+  public List_of_Radio_Buttons_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B (  ) {
     this.BuildSut (  );
 
     this.when_select_row_OPTION_B_in_MyRadioButtons (  );
 
     this.then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B (  );
+
+  }
+  /** 
+  Scenario: List of Radio Button Groups
+    given: 
+     when: select row OPTION_B in MyRadioButtonGroups
+     then: MyRadioButtonGroups has 3 rows and selected row handle OPTION_B */
+
+  public List_of_Radio_Button_Groups_given_when_select_row_OPTION_B_in_MyRadioButtonGroups_then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B (  ) {
+    this.BuildSut (  );
+
+    this.when_select_row_OPTION_B_in_MyRadioButtonGroups (  );
+
+    this.then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B (  );
 
   }
   
@@ -111,6 +125,11 @@ class ListViews_ViewTest {
   
   public when_select_row_OPTION_B_in_MyRadioButtons (  ) {
     this.sut.myRadioButtonsListRowSelected ( "OPTION_B" );
+
+  }
+  
+  public when_select_row_OPTION_B_in_MyRadioButtonGroups (  ) {
+    this.sut.myRadioButtonGroupsListRowSelected ( "OPTION_B" );
 
   }
   
@@ -402,7 +421,9 @@ class ListViews_ViewTest {
 
       AssertEqualWithMessage ( "OPTION_A", row0.getRowHandle (  ), "Expected that list view MyRadioButtons row at index 0 has rowhandle <OPTION_A>, but was <" + row0.getRowHandle (  ) + ">" );
 
-      AssertTrueWithMessage ( row0.getIsOptionRadioButtonGroupEnabled (  ), "Expected radio button group Option is enabled, but it was disabled" );
+      AssertEqualWithMessage ( "Option A", row0.getOptionRadioButtonText (  ), "Expected that radio button Option has text <" + "Option A" + ">, but was <" + row0.getOptionRadioButtonText (  ) + ">" );
+
+      AssertTrueWithMessage ( row0.getIsOptionRadioButtonEnabled (  ), "Expected radio button Option is enabled, but it was disabled" );
 
     }
 
@@ -411,7 +432,9 @@ class ListViews_ViewTest {
 
       AssertEqualWithMessage ( "OPTION_B", row1.getRowHandle (  ), "Expected that list view MyRadioButtons row at index 1 has rowhandle <OPTION_B>, but was <" + row1.getRowHandle (  ) + ">" );
 
-      AssertEqualWithMessage ( Option, row1.getOptionRadioButtonGroupSelectedEntry (  ), "Expected that radio button group Option has selected option <" + "Option" + ">, but was <" + convertOptionToString ( row1.getOptionRadioButtonGroupSelectedEntry (  ) ) + ">" );
+      AssertEqualWithMessage ( "Option B", row1.getOptionRadioButtonText (  ), "Expected that radio button Option has text <" + "Option B" + ">, but was <" + row1.getOptionRadioButtonText (  ) + ">" );
+
+      AssertTrueWithMessage ( row1.getIsOptionRadioButtonEnabled (  ), "Expected radio button Option is enabled, but it was disabled" );
 
     }
 
@@ -420,11 +443,49 @@ class ListViews_ViewTest {
 
       AssertEqualWithMessage ( "OPTION_C", row2.getRowHandle (  ), "Expected that list view MyRadioButtons row at index 2 has rowhandle <OPTION_C>, but was <" + row2.getRowHandle (  ) + ">" );
 
-      AssertTrueWithMessage ( row2.getIsOptionRadioButtonGroupEnabled (  ), "Expected radio button group Option is enabled, but it was disabled" );
+      AssertEqualWithMessage ( "Option C", row2.getOptionRadioButtonText (  ), "Expected that radio button Option has text <" + "Option C" + ">, but was <" + row2.getOptionRadioButtonText (  ) + ">" );
+
+      AssertFalseWithMessage ( row2.getIsOptionRadioButtonEnabled (  ), "Expected radio button Option is disabled, but it was enabled" );
 
     }
 
     AssertEqualWithMessage ( "OPTION_B", this.sut.getMyRadioButtonsListSelectedRow (  ), "Expected that list view MyRadioButtons has selected row with row handle <" + "OPTION_B" + ">, but was <" + this.sut.getMyRadioButtonsListSelectedRow (  ) + ">" );
+
+  }
+  
+  public then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B (  ) {
+    let actualRows: ListViews_ViewModelMyRadioButtonGroupsRow [] = this.sut.getMyRadioButtonGroupsListRows (  );
+
+    AssertEqualWithMessage ( 3, actualRows->size (  ), "Expected that list view MyRadioButtonGroups has 3 rows, but has " + IntegerFunctions:: ToString ( actualRows->size (  ) ) );
+
+    {
+      let row0: ListViews_ViewModelMyRadioButtonGroupsRow = actualRows[ 1 ];
+
+      AssertEqualWithMessage ( "OPTION_A", row0.getRowHandle (  ), "Expected that list view MyRadioButtonGroups row at index 0 has rowhandle <OPTION_A>, but was <" + row0.getRowHandle (  ) + ">" );
+
+      AssertTrueWithMessage ( row0.getIsOptionRadioButtonGroupEnabled (  ), "Expected radio button group Option is enabled, but it was disabled" );
+
+    }
+
+    {
+      let row1: ListViews_ViewModelMyRadioButtonGroupsRow = actualRows[ 2 ];
+
+      AssertEqualWithMessage ( "OPTION_B", row1.getRowHandle (  ), "Expected that list view MyRadioButtonGroups row at index 1 has rowhandle <OPTION_B>, but was <" + row1.getRowHandle (  ) + ">" );
+
+      AssertEqualWithMessage ( Option, row1.getOptionRadioButtonGroupSelectedEntry (  ), "Expected that radio button group Option has selected option <" + "Option" + ">, but was <" + convertOptionToString ( row1.getOptionRadioButtonGroupSelectedEntry (  ) ) + ">" );
+
+    }
+
+    {
+      let row2: ListViews_ViewModelMyRadioButtonGroupsRow = actualRows[ 3 ];
+
+      AssertEqualWithMessage ( "OPTION_C", row2.getRowHandle (  ), "Expected that list view MyRadioButtonGroups row at index 2 has rowhandle <OPTION_C>, but was <" + row2.getRowHandle (  ) + ">" );
+
+      AssertTrueWithMessage ( row2.getIsOptionRadioButtonGroupEnabled (  ), "Expected radio button group Option is enabled, but it was disabled" );
+
+    }
+
+    AssertEqualWithMessage ( "OPTION_B", this.sut.getMyRadioButtonGroupsListSelectedRow (  ), "Expected that list view MyRadioButtonGroups has selected row with row handle <" + "OPTION_B" + ">, but was <" + this.sut.getMyRadioButtonGroupsListSelectedRow (  ) + ">" );
 
   }
 }

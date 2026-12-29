@@ -1,0 +1,28 @@
+namespace widgetassertions ;
+
+
+
+
+public class ListViews_ViewModelMyRadioButtonGroupsRow {
+  
+  private OptionRadioButtonGroupSelectedEntry : ListViews_ViewModelOptionOption  ;
+  
+  public getOptionRadioButtonGroupSelectedEntry (  ) : ListViews_ViewModelOptionOption  {
+    return this.OptionRadioButtonGroupSelectedEntry;
+
+  }
+  
+  private isOptionRadioButtonGroupEnabled : Boolean  ;
+  
+  public getIsOptionRadioButtonGroupEnabled (  ) : Boolean  {
+    return this.isOptionRadioButtonGroupEnabled;
+
+  }
+  
+  private RowHandle : String  ;
+  
+  public getRowHandle (  ) : String  {
+    return this.RowHandle;
+
+  }
+}

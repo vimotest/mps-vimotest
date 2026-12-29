@@ -141,11 +141,29 @@ namespace widgetassertions
             return this.MyRadioButtonsListSelectedRow;
         }
 
+        private System.Collections.Generic.List<widgetassertions.ListViews_ViewModelMyRadioButtonGroupsRow> MyRadioButtonGroupsListRows = new System.Collections.Generic.List<widgetassertions.ListViews_ViewModelMyRadioButtonGroupsRow>();
+
+        public virtual System.Collections.Generic.List<widgetassertions.ListViews_ViewModelMyRadioButtonGroupsRow> getMyRadioButtonGroupsListRows()
+        {
+            return this.MyRadioButtonGroupsListRows;
+        }
+
+        private string MyRadioButtonGroupsListSelectedRow;
+
+        public virtual string getMyRadioButtonGroupsListSelectedRow()
+        {
+            return this.MyRadioButtonGroupsListSelectedRow;
+        }
+
         public virtual void buttonsButtonClicked(int rowIndex)
         {
         }
 
         public virtual void myRadioButtonsListRowSelected(string rowHandle)
+        {
+        }
+
+        public virtual void myRadioButtonGroupsListRowSelected(string rowHandle)
         {
         }
     }

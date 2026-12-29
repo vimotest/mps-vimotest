@@ -8,6 +8,7 @@ set(GENERATED_SOURCES
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyListWithMultiRowSelectionRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyButtonsRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyRadioButtonsRow.cpp
+  ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyRadioButtonGroupsRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyListViewElementsRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyStringRowHandleListViewElementsRow.cpp
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyIndexBasedMultiSelectRowListViewElementsRow.cpp
@@ -71,6 +72,7 @@ set(GENERATED_HEADERS
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyListWithMultiRowSelectionRow.h
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyButtonsRow.h
   ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyRadioButtonsRow.h
+  ${CMAKE_CURRENT_LIST_DIR}/widgetassertions/ListViews_ViewModelMyRadioButtonGroupsRow.h
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyListViewElementsRow.h
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyStringRowHandleListViewElementsRow.h
   ${CMAKE_CURRENT_LIST_DIR}/commands/SelectRowCommand_ViewModelMyIndexBasedMultiSelectRowListViewElementsRow.h

@@ -451,8 +451,12 @@
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
+        <property id="1156234966388" name="shortDescription" index="OYnhT" />
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
+      </concept>
+      <concept id="1196978630214" name="jetbrains.mps.lang.core.structure.IResolveInfo" flags="ngI" index="2Lv6Xg">
+        <property id="1196978656277" name="resolveInfo" index="2Lvdk3" />
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
@@ -10851,7 +10855,19 @@
     <property role="3GE5qa" value="widgets.choices" />
     <ref role="13h7C2" to="at53:7NXUkdPQshI" resolve="RadioButtonWidget" />
     <node concept="13hLZK" id="7NXUkdPQsi4" role="13h7CW">
-      <node concept="3clFbS" id="7NXUkdPQsi5" role="2VODD2" />
+      <node concept="3clFbS" id="7NXUkdPQsi5" role="2VODD2">
+        <node concept="3clFbF" id="6iSZp$5MM4G" role="3cqZAp">
+          <node concept="2OqwBi" id="6iSZp$5MM4H" role="3clFbG">
+            <node concept="2OqwBi" id="6iSZp$5MM4I" role="2Oq$k0">
+              <node concept="13iPFW" id="6iSZp$5MM4J" role="2Oq$k0" />
+              <node concept="3TrEf2" id="6iSZp$5MM4K" role="2OqNvi">
+                <ref role="3Tt5mk" to="at53:6iSZp$5MM3Z" resolve="textFeature" />
+              </node>
+            </node>
+            <node concept="2DeJnY" id="6iSZp$5MM4L" role="2OqNvi" />
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="13i0hz" id="7NXUkdPQsi6" role="13h7CS">
       <property role="TrG5h" value="createEditorCell" />
@@ -10892,6 +10908,62 @@
             </node>
           </node>
         </node>
+        <node concept="3cpWs8" id="6iSZp$5N9hz" role="3cqZAp">
+          <node concept="3cpWsn" id="6iSZp$5N9h$" role="3cpWs9">
+            <property role="OYnhT" value="local variable" />
+            <property role="TrG5h" value="textAccessor" />
+            <property role="2Lvdk3" value="textAccessor" />
+            <node concept="10Nm6u" id="6iSZp$5N9h_" role="33vP2m" />
+            <node concept="3uibUv" id="6iSZp$5N9hA" role="1tU5fm">
+              <ref role="3uigEE" to="g51k:~PropertyAccessor" resolve="PropertyAccessor" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="6iSZp$5N9hF" role="3cqZAp">
+          <node concept="2OqwBi" id="6iSZp$5N9hG" role="3clFbw">
+            <node concept="2OqwBi" id="6iSZp$5N9hH" role="2Oq$k0">
+              <node concept="13iPFW" id="6iSZp$5N9hI" role="2Oq$k0" />
+              <node concept="3TrEf2" id="6iSZp$5N9hJ" role="2OqNvi">
+                <ref role="3Tt5mk" to="at53:6iSZp$5MM3Z" resolve="textFeature" />
+              </node>
+            </node>
+            <node concept="3TrcHB" id="6iSZp$5N9hK" role="2OqNvi">
+              <ref role="3TsBF5" to="at53:4OohpJQO3xr" resolve="supported" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="6iSZp$5N9hL" role="3clFbx">
+            <node concept="3clFbF" id="6iSZp$5N9hM" role="3cqZAp">
+              <node concept="37vLTI" id="6iSZp$5N9hN" role="3clFbG">
+                <node concept="37vLTw" id="6iSZp$5N9hO" role="37vLTJ">
+                  <ref role="3cqZAo" node="6iSZp$5N9h$" resolve="textAccessor" />
+                </node>
+                <node concept="2ShNRf" id="6iSZp$5N9hP" role="37vLTx">
+                  <node concept="1pGfFk" id="6iSZp$5N9hQ" role="2ShVmc">
+                    <property role="373rjd" value="true" />
+                    <ref role="37wK5l" to="g51k:~PropertyAccessor.&lt;init&gt;(org.jetbrains.mps.openapi.model.SNode,org.jetbrains.mps.openapi.language.SProperty,boolean,boolean)" resolve="PropertyAccessor" />
+                    <node concept="2OqwBi" id="6iSZp$5N9hR" role="37wK5m">
+                      <node concept="2OqwBi" id="6iSZp$5N9hS" role="2Oq$k0">
+                        <node concept="13iPFW" id="6iSZp$5N9hT" role="2Oq$k0" />
+                        <node concept="3TrEf2" id="6iSZp$5N9hU" role="2OqNvi">
+                          <ref role="3Tt5mk" to="at53:6iSZp$5MM3Z" resolve="textFeature" />
+                        </node>
+                      </node>
+                      <node concept="3TrEf2" id="6iSZp$5N9hV" role="2OqNvi">
+                        <ref role="3Tt5mk" to="at53:4xJPu9gt$hE" resolve="defaultText" />
+                      </node>
+                    </node>
+                    <node concept="355D3s" id="6iSZp$5N9hW" role="37wK5m">
+                      <ref role="355D3t" to="at53:4xJPu9gsd4J" resolve="SingleOrMultiLineString" />
+                      <ref role="355D3u" to="at53:4xJPu9gsdgT" resolve="singleLineValue" />
+                    </node>
+                    <node concept="3clFbT" id="6iSZp$5N9hX" role="37wK5m" />
+                    <node concept="3clFbT" id="6iSZp$5N9hY" role="37wK5m" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="7NXUkdPRVIf" role="3cqZAp">
           <node concept="BsUDl" id="7NXUkdPRVId" role="3clFbG">
             <ref role="37wK5l" node="7NXUkdPQ_j0" resolve="makeRadioButtonEditorCell" />
@@ -10903,6 +10975,9 @@
             </node>
             <node concept="13iPFW" id="7NXUkdPRXYP" role="37wK5m" />
             <node concept="13iPFW" id="7NXUkdPRY4j" role="37wK5m" />
+            <node concept="37vLTw" id="6iSZp$5N9ij" role="37wK5m">
+              <ref role="3cqZAo" node="6iSZp$5N9h$" resolve="textAccessor" />
+            </node>
           </node>
         </node>
       </node>
@@ -11006,30 +11081,93 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbF" id="12kpBrp2Fri" role="3cqZAp">
-          <node concept="2OqwBi" id="12kpBrp2Frk" role="3clFbG">
-            <node concept="37vLTw" id="12kpBrp2Frl" role="2Oq$k0">
-              <ref role="3cqZAo" node="12kpBrp2phf" resolve="radioRow" />
+        <node concept="3clFbJ" id="6iSZp$5N96f" role="3cqZAp">
+          <node concept="3y3z36" id="6iSZp$5N96g" role="3clFbw">
+            <node concept="37vLTw" id="6iSZp$5N96h" role="3uHU7B">
+              <ref role="3cqZAo" node="6iSZp$5N4Z0" resolve="textAccessor" />
             </node>
-            <node concept="liA8E" id="12kpBrp2Frm" role="2OqNvi">
-              <ref role="37wK5l" to="g51k:~EditorCell_Collection.addEditorCell(jetbrains.mps.openapi.editor.cells.EditorCell)" resolve="addEditorCell" />
-              <node concept="2ShNRf" id="12kpBrp2Hfz" role="37wK5m">
-                <node concept="1pGfFk" id="12kpBrp329H" role="2ShVmc">
-                  <property role="373rjd" value="true" />
-                  <ref role="37wK5l" to="g51k:~EditorCell_Constant.&lt;init&gt;(jetbrains.mps.openapi.editor.EditorContext,org.jetbrains.mps.openapi.model.SNode,java.lang.String)" resolve="EditorCell_Constant" />
-                  <node concept="37vLTw" id="12kpBrp33o5" role="37wK5m">
+            <node concept="10Nm6u" id="6iSZp$5N96i" role="3uHU7w" />
+          </node>
+          <node concept="9aQIb" id="6iSZp$5N96j" role="9aQIa">
+            <node concept="3clFbS" id="6iSZp$5N96k" role="9aQI4">
+              <node concept="3clFbF" id="6iSZp$5N96l" role="3cqZAp">
+                <node concept="2OqwBi" id="6iSZp$5N96m" role="3clFbG">
+                  <node concept="37vLTw" id="6iSZp$5N96n" role="2Oq$k0">
+                    <ref role="3cqZAo" node="12kpBrp2phf" resolve="radioRow" />
+                  </node>
+                  <node concept="liA8E" id="6iSZp$5N96o" role="2OqNvi">
+                    <ref role="37wK5l" to="g51k:~EditorCell_Collection.addEditorCell(jetbrains.mps.openapi.editor.cells.EditorCell)" resolve="addEditorCell" />
+                    <node concept="2ShNRf" id="6iSZp$5N96p" role="37wK5m">
+                      <node concept="1pGfFk" id="6iSZp$5N96q" role="2ShVmc">
+                        <property role="373rjd" value="true" />
+                        <ref role="37wK5l" to="g51k:~EditorCell_Constant.&lt;init&gt;(jetbrains.mps.openapi.editor.EditorContext,org.jetbrains.mps.openapi.model.SNode,java.lang.String)" resolve="EditorCell_Constant" />
+                        <node concept="37vLTw" id="6iSZp$5N96r" role="37wK5m">
+                          <ref role="3cqZAo" node="7NXUkdPQAVy" resolve="context" />
+                        </node>
+                        <node concept="37vLTw" id="6iSZp$5N96s" role="37wK5m">
+                          <ref role="3cqZAo" node="7NXUkdPQAVA" resolve="node" />
+                        </node>
+                        <node concept="2OqwBi" id="6iSZp$5N96t" role="37wK5m">
+                          <node concept="37vLTw" id="6iSZp$5N96u" role="2Oq$k0">
+                            <ref role="3cqZAo" node="7NXUkdPQFGe" resolve="radioButton" />
+                          </node>
+                          <node concept="3TrcHB" id="6iSZp$5N96v" role="2OqNvi">
+                            <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="6iSZp$5N96y" role="3clFbx">
+            <node concept="3cpWs8" id="6iSZp$5N96z" role="3cqZAp">
+              <node concept="3cpWsn" id="6iSZp$5N96$" role="3cpWs9">
+                <property role="OYnhT" value="local variable" />
+                <property role="TrG5h" value="textCell" />
+                <property role="2Lvdk3" value="textCell" />
+                <node concept="2YIFZM" id="6iSZp$5N96_" role="33vP2m">
+                  <ref role="37wK5l" to="g51k:~EditorCell_Property.create(jetbrains.mps.openapi.editor.EditorContext,jetbrains.mps.nodeEditor.cells.ModelAccessor,org.jetbrains.mps.openapi.model.SNode)" resolve="create" />
+                  <ref role="1Pybhc" to="g51k:~EditorCell_Property" resolve="EditorCell_Property" />
+                  <node concept="37vLTw" id="6iSZp$5N96A" role="37wK5m">
                     <ref role="3cqZAo" node="7NXUkdPQAVy" resolve="context" />
                   </node>
-                  <node concept="37vLTw" id="12kpBrp33vI" role="37wK5m">
+                  <node concept="37vLTw" id="6iSZp$5N96B" role="37wK5m">
+                    <ref role="3cqZAo" node="6iSZp$5N4Z0" resolve="textAccessor" />
+                  </node>
+                  <node concept="37vLTw" id="6iSZp$5N96C" role="37wK5m">
                     <ref role="3cqZAo" node="7NXUkdPQAVA" resolve="node" />
                   </node>
-                  <node concept="2OqwBi" id="12kpBrp34V0" role="37wK5m">
-                    <node concept="37vLTw" id="12kpBrp33Iq" role="2Oq$k0">
-                      <ref role="3cqZAo" node="7NXUkdPQFGe" resolve="radioButton" />
-                    </node>
-                    <node concept="3TrcHB" id="12kpBrp36dT" role="2OqNvi">
-                      <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
-                    </node>
+                </node>
+                <node concept="3uibUv" id="6iSZp$5N96D" role="1tU5fm">
+                  <ref role="3uigEE" to="g51k:~EditorCell_Property" resolve="EditorCell_Property" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="6iSZp$5N96E" role="3cqZAp">
+              <node concept="2OqwBi" id="6iSZp$5N96F" role="3clFbG">
+                <node concept="37vLTw" id="6iSZp$5N96G" role="2Oq$k0">
+                  <ref role="3cqZAo" node="6iSZp$5N96$" resolve="textCell" />
+                </node>
+                <node concept="liA8E" id="6iSZp$5N96H" role="2OqNvi">
+                  <ref role="37wK5l" to="g51k:~EditorCell_Label.setDefaultText(java.lang.String)" resolve="setDefaultText" />
+                  <node concept="Xl_RD" id="6iSZp$5N96I" role="37wK5m">
+                    <property role="Xl_RC" value="&lt;no text&gt;" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="6iSZp$5N96J" role="3cqZAp">
+              <node concept="2OqwBi" id="6iSZp$5N96K" role="3clFbG">
+                <node concept="37vLTw" id="6iSZp$5N96L" role="2Oq$k0">
+                  <ref role="3cqZAo" node="12kpBrp2phf" resolve="radioRow" />
+                </node>
+                <node concept="liA8E" id="6iSZp$5N96M" role="2OqNvi">
+                  <ref role="37wK5l" to="g51k:~EditorCell_Collection.addEditorCell(jetbrains.mps.openapi.editor.cells.EditorCell)" resolve="addEditorCell" />
+                  <node concept="37vLTw" id="6iSZp$5N96N" role="37wK5m">
+                    <ref role="3cqZAo" node="6iSZp$5N96$" resolve="textCell" />
                   </node>
                 </node>
               </node>
@@ -11040,6 +11178,12 @@
           <node concept="37vLTw" id="12kpBrp2zWs" role="3clFbG">
             <ref role="3cqZAo" node="12kpBrp2phf" resolve="radioRow" />
           </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="6iSZp$5N4Z0" role="3clF46">
+        <property role="TrG5h" value="textAccessor" />
+        <node concept="3uibUv" id="6iSZp$5N4Z1" role="1tU5fm">
+          <ref role="3uigEE" to="g51k:~ModelAccessor" resolve="ModelAccessor" />
         </node>
       </node>
     </node>
@@ -11528,6 +11672,7 @@
                           <node concept="37vLTw" id="726f6VabTR1" role="37wK5m">
                             <ref role="3cqZAo" node="12kpBrp2fbl" resolve="radioButton" />
                           </node>
+                          <node concept="10Nm6u" id="6iSZp$5N9w3" role="37wK5m" />
                         </node>
                       </node>
                     </node>

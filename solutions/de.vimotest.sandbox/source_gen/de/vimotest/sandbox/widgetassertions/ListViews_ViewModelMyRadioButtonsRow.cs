@@ -1,24 +1,22 @@
 /// <filename>
 ///     ListViews_ViewModelMyRadioButtonsRow.cs
 /// </filename>
-using widgetassertions;
-
 namespace widgetassertions
 {
     public class ListViews_ViewModelMyRadioButtonsRow
     {
-        private widgetassertions.ListViews_ViewModelOptionOption OptionRadioButtonGroupSelectedEntry;
+        private bool isOptionRadioButtonEnabled;
 
-        public virtual widgetassertions.ListViews_ViewModelOptionOption getOptionRadioButtonGroupSelectedEntry()
+        public virtual bool getIsOptionRadioButtonEnabled()
         {
-            return this.OptionRadioButtonGroupSelectedEntry;
+            return this.isOptionRadioButtonEnabled;
         }
 
-        private bool isOptionRadioButtonGroupEnabled;
+        private string OptionRadioButtonText;
 
-        public virtual bool getIsOptionRadioButtonGroupEnabled()
+        public virtual string getOptionRadioButtonText()
         {
-            return this.isOptionRadioButtonGroupEnabled;
+            return this.OptionRadioButtonText;
         }
 
         private string RowHandle;

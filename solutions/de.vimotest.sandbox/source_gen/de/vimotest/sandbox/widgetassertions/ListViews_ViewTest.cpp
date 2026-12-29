@@ -10,6 +10,7 @@
 #include "ListViews_ViewModelMyStringRowHandlesRow.h"
 #include "ListViews_ViewModelMyListWithMultiRowSelectionRow.h"
 #include "ListViews_ViewModelMyRadioButtonsRow.h"
+#include "ListViews_ViewModelMyRadioButtonGroupsRow.h"
 #include "convertOptionToString.hpp"
 #include "ListViews_ViewModelOptionOption.h"
 #include "ListViews_ViewModelTestEnvironmentImpl.h"
@@ -26,6 +27,7 @@ namespace widgetassertions
     virtual void given_empty_context();
     // When Helper Definitions
     virtual void when_select_row_OPTION_B_in_MyRadioButtons();
+    virtual void when_select_row_OPTION_B_in_MyRadioButtonGroups();
     // Then Helper Definitions
     virtual void then_MyListOfLabel_has_4_rows_and_selected_row_index_3();
     virtual void then_MyListOfImages_has_2_rows();
@@ -36,6 +38,7 @@ namespace widgetassertions
     virtual void then_MyListOfLabel_has_4_rows_1();
     virtual void then_MyButtons_has_1_rows();
     virtual void then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B();
+    virtual void then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B();
   protected:
     void SetUp() override;
   };
@@ -87,15 +90,25 @@ namespace widgetassertions
     this->BuildSut();
     this->then_MyButtons_has_1_rows();
   }
-  /// Scenario: List of Radio Buttons (options known at runtime)
+  /// Scenario: List of Radio Buttons
   ///   given:
   ///    when: select row OPTION_B in MyRadioButtons
   ///    then: MyRadioButtons has 3 rows and selected row handle OPTION_B
-  TEST_F(ListViews_ViewTest, List_of_Radio_Buttons_options_known_at_runtime_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B)
+  TEST_F(ListViews_ViewTest, List_of_Radio_Buttons_given_when_select_row_OPTION_B_in_MyRadioButtons_then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B)
   {
     this->BuildSut();
     this->when_select_row_OPTION_B_in_MyRadioButtons();
     this->then_MyRadioButtons_has_3_rows_and_selected_row_handle_OPTION_B();
+  }
+  /// Scenario: List of Radio Button Groups
+  ///   given:
+  ///    when: select row OPTION_B in MyRadioButtonGroups
+  ///    then: MyRadioButtonGroups has 3 rows and selected row handle OPTION_B
+  TEST_F(ListViews_ViewTest, List_of_Radio_Button_Groups_given_when_select_row_OPTION_B_in_MyRadioButtonGroups_then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B)
+  {
+    this->BuildSut();
+    this->when_select_row_OPTION_B_in_MyRadioButtonGroups();
+    this->then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B();
   }
   void ListViews_ViewTest::BuildSut()
   {
@@ -107,6 +120,10 @@ namespace widgetassertions
   void ListViews_ViewTest::when_select_row_OPTION_B_in_MyRadioButtons()
   {
     this->sut->myRadioButtonsListRowSelected(std::string("OPTION_B"));
+  }
+  void ListViews_ViewTest::when_select_row_OPTION_B_in_MyRadioButtonGroups()
+  {
+    this->sut->myRadioButtonGroupsListRowSelected(std::string("OPTION_B"));
   }
   void ListViews_ViewTest::then_MyListOfLabel_has_4_rows_and_selected_row_index_3()
   {
@@ -276,18 +293,42 @@ namespace widgetassertions
     // {
     auto& row0 = actualRows.at(0);
     EXPECT_EQ(std::string("OPTION_A"), row0->getRowHandle()) << std::string("Expected that list view MyRadioButtons row at index 0 has rowhandle <OPTION_A>, but was <") + row0->getRowHandle() + std::string(">");
-    EXPECT_TRUE(row0->getIsOptionRadioButtonGroupEnabled()) << std::string("Expected radio button group Option is enabled, but it was disabled");
+    EXPECT_EQ(std::string("Option A"), row0->getOptionRadioButtonText()) << std::string("Expected that radio button Option has text <") + std::string("Option A") + std::string(">, but was <") + row0->getOptionRadioButtonText() + std::string(">");
+    EXPECT_TRUE(row0->getIsOptionRadioButtonEnabled()) << std::string("Expected radio button Option is enabled, but it was disabled");
     // }
     // {
     auto& row1 = actualRows.at(1);
     EXPECT_EQ(std::string("OPTION_B"), row1->getRowHandle()) << std::string("Expected that list view MyRadioButtons row at index 1 has rowhandle <OPTION_B>, but was <") + row1->getRowHandle() + std::string(">");
-    EXPECT_EQ(widgetassertions::ListViews_ViewModelOptionOption::Option, row1->getOptionRadioButtonGroupSelectedEntry()) << std::string("Expected that radio button group Option has selected option <") + std::string("Option") + std::string(">, but was <") + widgetassertions::convertOptionToString(row1->getOptionRadioButtonGroupSelectedEntry()) + std::string(">");
+    EXPECT_EQ(std::string("Option B"), row1->getOptionRadioButtonText()) << std::string("Expected that radio button Option has text <") + std::string("Option B") + std::string(">, but was <") + row1->getOptionRadioButtonText() + std::string(">");
+    EXPECT_TRUE(row1->getIsOptionRadioButtonEnabled()) << std::string("Expected radio button Option is enabled, but it was disabled");
     // }
     // {
     auto& row2 = actualRows.at(2);
     EXPECT_EQ(std::string("OPTION_C"), row2->getRowHandle()) << std::string("Expected that list view MyRadioButtons row at index 2 has rowhandle <OPTION_C>, but was <") + row2->getRowHandle() + std::string(">");
-    EXPECT_TRUE(row2->getIsOptionRadioButtonGroupEnabled()) << std::string("Expected radio button group Option is enabled, but it was disabled");
+    EXPECT_EQ(std::string("Option C"), row2->getOptionRadioButtonText()) << std::string("Expected that radio button Option has text <") + std::string("Option C") + std::string(">, but was <") + row2->getOptionRadioButtonText() + std::string(">");
+    EXPECT_FALSE(row2->getIsOptionRadioButtonEnabled()) << std::string("Expected radio button Option is disabled, but it was enabled");
     // }
     EXPECT_EQ(std::string("OPTION_B"), this->sut->getMyRadioButtonsListSelectedRow()) << std::string("Expected that list view MyRadioButtons has selected row with row handle <") + std::string("OPTION_B") + std::string(">, but was <") + this->sut->getMyRadioButtonsListSelectedRow() + std::string(">");
+  }
+  void ListViews_ViewTest::then_MyRadioButtonGroups_has_3_rows_and_selected_row_handle_OPTION_B()
+  {
+    auto actualRows = this->sut->getMyRadioButtonGroupsListRows();
+    EXPECT_EQ(3, actualRows.size()) << std::string("Expected that list view MyRadioButtonGroups has 3 rows, but has ") + std::to_string(actualRows.size());
+    // {
+    auto& row0 = actualRows.at(0);
+    EXPECT_EQ(std::string("OPTION_A"), row0->getRowHandle()) << std::string("Expected that list view MyRadioButtonGroups row at index 0 has rowhandle <OPTION_A>, but was <") + row0->getRowHandle() + std::string(">");
+    EXPECT_TRUE(row0->getIsOptionRadioButtonGroupEnabled()) << std::string("Expected radio button group Option is enabled, but it was disabled");
+    // }
+    // {
+    auto& row1 = actualRows.at(1);
+    EXPECT_EQ(std::string("OPTION_B"), row1->getRowHandle()) << std::string("Expected that list view MyRadioButtonGroups row at index 1 has rowhandle <OPTION_B>, but was <") + row1->getRowHandle() + std::string(">");
+    EXPECT_EQ(widgetassertions::ListViews_ViewModelOptionOption::Option, row1->getOptionRadioButtonGroupSelectedEntry()) << std::string("Expected that radio button group Option has selected option <") + std::string("Option") + std::string(">, but was <") + widgetassertions::convertOptionToString(row1->getOptionRadioButtonGroupSelectedEntry()) + std::string(">");
+    // }
+    // {
+    auto& row2 = actualRows.at(2);
+    EXPECT_EQ(std::string("OPTION_C"), row2->getRowHandle()) << std::string("Expected that list view MyRadioButtonGroups row at index 2 has rowhandle <OPTION_C>, but was <") + row2->getRowHandle() + std::string(">");
+    EXPECT_TRUE(row2->getIsOptionRadioButtonGroupEnabled()) << std::string("Expected radio button group Option is enabled, but it was disabled");
+    // }
+    EXPECT_EQ(std::string("OPTION_B"), this->sut->getMyRadioButtonGroupsListSelectedRow()) << std::string("Expected that list view MyRadioButtonGroups has selected row with row handle <") + std::string("OPTION_B") + std::string(">, but was <") + this->sut->getMyRadioButtonGroupsListSelectedRow() + std::string(">");
   }
 }

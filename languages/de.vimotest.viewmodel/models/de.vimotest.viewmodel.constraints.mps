@@ -1208,6 +1208,39 @@
         </node>
       </node>
     </node>
+    <node concept="9SLcT" id="3ORLxZ6WeFr" role="9SGkU">
+      <node concept="3clFbS" id="3ORLxZ6WeFs" role="2VODD2">
+        <node concept="3clFbJ" id="3ORLxZ6WeFt" role="3cqZAp">
+          <property role="TyiWK" value="true" />
+          <node concept="17R0WA" id="3ORLxZ6WeFu" role="3clFbw">
+            <node concept="2DA6wF" id="3ORLxZ6WeFv" role="3uHU7B" />
+            <node concept="359W_D" id="3ORLxZ6WeFw" role="3uHU7w">
+              <ref role="359W_E" to="at53:q9OOkGw2yi" resolve="TableColumnWidget" />
+              <ref role="359W_F" to="at53:q9OOkGQqmU" resolve="widgetType" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="3ORLxZ6WeFx" role="3clFbx">
+            <node concept="3cpWs6" id="3ORLxZ6WeFy" role="3cqZAp">
+              <node concept="3fqX7Q" id="3ORLxZ6WeFz" role="3cqZAk">
+                <node concept="2OqwBi" id="3ORLxZ6WeF$" role="3fr31v">
+                  <node concept="2DD5aU" id="3ORLxZ6WeF_" role="2Oq$k0" />
+                  <node concept="2Zo12i" id="3ORLxZ6WeFA" role="2OqNvi">
+                    <node concept="chp4Y" id="3ORLxZ6WeFB" role="2Zo12j">
+                      <ref role="cht4Q" to="at53:30uXY1Sh9ET" resolve="IRowBasedViewWidget" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="3ORLxZ6WeFC" role="3cqZAp">
+          <node concept="3clFbT" id="3ORLxZ6WeFD" role="3clFbG">
+            <property role="3clFbU" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1M2fIO" id="3U$wxSqnC95">
     <property role="3GE5qa" value="viewmodel" />
